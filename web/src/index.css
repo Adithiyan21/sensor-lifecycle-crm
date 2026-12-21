@@ -1,0 +1,291 @@
+@import "tailwindcss";
+
+/* ── Design system: light engineering blueprint ───────────────────────── */
+@theme {
+  --font-sans: "Inter Variable", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-display: "Sora Variable", "Inter Variable", system-ui, sans-serif;
+
+  --color-navy: #0b2545; /* headings */
+  --color-body: #475569; /* body copy */
+  --color-primary: #1769e0; /* the one brand blue */
+  --color-primary-600: #1259c4;
+  --color-primary-700: #0e4aa6;
+  --color-sky: #e0edff; /* soft accent */
+  --color-mist: #f1f7fe; /* section tint */
+  --color-grid: #dce9f9; /* blueprint lines */
+  --color-line: #dce6f2; /* card borders */
+
+  /* legacy names → new palette, so older class names stay on-brand */
+  --color-brand-50: #f1f7fe;
+  --color-brand-100: #e0edff;
+  --color-brand-200: #c7dcf7;
+  --color-brand-600: #1769e0;
+  --color-brand-700: #1259c4;
+  --color-brand-800: #0b2545;
+  --color-brand-900: #0b2545;
+  --color-accent-400: #1259c4;
+  --color-accent-500: #1769e0;
+
+  --shadow-card: 0 1px 2px rgb(11 37 69 / 0.04), 0 8px 24px -12px rgb(11 37 69 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(11 37 69 / 0.05), 0 22px 40px -18px rgb(23 105 224 / 0.28);
+
+  --animate-spin-slow: spin 18s linear infinite;
+}
+
+@layer base {
+  html {
+    color: var(--color-body);
+    background: #fff;
+  }
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-navy);
+    letter-spacing: -0.02em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility container-x {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+@utility section {
+  @apply py-20 sm:py-24;
+}
+@utility eyebrow {
+  @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-primary;
+}
+@utility h-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+  color: var(--color-navy);
+}
+@utility blueprint {
+  background-color: #fff;
+  background-image:
+    linear-gradient(var(--color-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: -1px -1px;
+}
+@utility card {
+  @apply rounded-2xl border border-line bg-white;
+  box-shadow: var(--shadow-card);
+}
+@utility card-lift {
+  @apply card transition-[transform,box-shadow] duration-300 hover:-translate-y-1;
+  &:hover {
+    box-shadow: var(--shadow-lift);
+  }
+}
+@utility chip {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1 text-xs font-medium text-navy;
+}
+@utility glass {
+  @apply border border-white/60 bg-white/70 backdrop-blur-md;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+}
+@utility btn-primary {
+  @apply btn bg-primary text-white shadow-sm hover:bg-primary-600;
+}
+@utility btn-accent {
+  @apply btn-primary;
+}
+@utility btn-outline {
+  @apply btn border border-line bg-white text-navy hover:border-primary hover:text-primary;
+}
+@utility btn-outline-light {
+  @apply btn border border-white/70 text-white hover:bg-white/10;
+}
+@utility input {
+  @apply block w-full rounded-xl border border-line bg-white px-3.5 py-3 text-sm text-navy placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-4 focus:ring-sky;
+}
+@utility input-error {
+  @apply border-red-500 focus:border-red-600 focus:ring-red-100;
+}
+
+/* flip cards */
+@utility perspective {
+  perspective: 1200px;
+}
+@utility preserve-3d {
+  transform-style: preserve-3d;
+}
+@utility backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.hero-sensor-marker {
+  position: absolute;
+  z-index: 1;
+  width: 1.15rem;
+  height: 1.15rem;
+}
+.hero-car-canvas { transform: scale(1.08); }
+.hero-sensor-dot {
+  display: block;
+  width: 1.15rem;
+  height: 1.15rem;
+  border: 2px solid white;
+  border-radius: 9999px;
+  background: #38bdf8;
+  box-shadow: 0 0 0 4px rgb(56 189 248 / 14%), 0 2px 6px rgb(11 37 69 / 16%);
+  animation: sensor-pulse 2s ease-out infinite;
+}
+.hero-sensor-name {
+  position: absolute;
+  left: 3rem;
+  top: -4.5rem;
+  display: block;
+  width: max-content;
+  max-width: 8rem;
+  padding: 0;
+  color: #0b2545;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 0 1px 4px rgb(255 255 255 / 90%);
+  opacity: 0;
+  transform: translateY(0.25rem);
+}
+.hero-sensor-leader {
+  position: absolute;
+  left: 0.55rem;
+  top: 0.55rem;
+  width: 3rem;
+  border-top: 1.5px dashed #7dd3fc;
+  opacity: 0;
+  transform: rotate(var(--leader-angle, 0deg)) scaleX(0);
+  transform-origin: left center;
+}
+.hero-pin-parking { --leader-angle: -90deg; }
+.hero-pin-parking .hero-sensor-leader { width: 2.8rem; }
+.hero-pin-parking .hero-sensor-name { left: -3.4rem; top: -3.7rem; }
+.hero-pin-motion { --leader-angle: -90deg; }
+.hero-pin-motion .hero-sensor-leader { width: 6.4rem; }
+.hero-pin-motion .hero-sensor-name { left: -3.4rem; top: -7rem; }
+.hero-pin-door { --leader-angle: 45deg; }
+.hero-pin-door .hero-sensor-leader { width: 3.5rem; }
+.hero-pin-door .hero-sensor-name { left: 3rem; top: 2.5rem; }
+.hero-pin-gas { --leader-angle: -45deg; }
+.hero-pin-gas .hero-sensor-leader { width: 5.8rem; }
+.hero-pin-gas .hero-sensor-name { left: 3rem; top: -5.4rem; width: 7.2rem; }
+.hero-pin-parking {
+  animation: hero-pin-parking 15s linear infinite paused;
+}
+.hero-pin-motion {
+  animation: hero-pin-motion 15s linear infinite paused;
+}
+.hero-pin-door {
+  animation: hero-pin-door 15s linear infinite paused;
+}
+.hero-pin-gas {
+  animation: hero-pin-gas 15s linear infinite paused;
+}
+.hero-rotation-playing .hero-pin-parking,
+.hero-rotation-playing .hero-pin-motion,
+.hero-rotation-playing .hero-pin-door,
+.hero-rotation-playing .hero-pin-gas { animation-play-state: running; }
+.hero-rotation-playing .hero-pin-parking .hero-sensor-leader { animation: callout-line 0.45s ease-out 0.25s forwards; }
+.hero-rotation-playing .hero-pin-parking .hero-sensor-name { animation: callout-name 0.4s ease-out 0.55s forwards; }
+.hero-rotation-playing .hero-pin-motion .hero-sensor-leader { animation: callout-line 0.45s ease-out 0.55s forwards; }
+.hero-rotation-playing .hero-pin-motion .hero-sensor-name { animation: callout-name 0.4s ease-out 0.85s forwards; }
+.hero-rotation-playing .hero-pin-door .hero-sensor-leader { animation: callout-line 0.45s ease-out 0.85s forwards; }
+.hero-rotation-playing .hero-pin-door .hero-sensor-name { animation: callout-name 0.4s ease-out 1.15s forwards; }
+.hero-rotation-playing .hero-pin-gas .hero-sensor-leader { animation: callout-line 0.45s ease-out 1.15s forwards; }
+.hero-rotation-playing .hero-pin-gas .hero-sensor-name { animation: callout-name 0.4s ease-out 1.45s forwards; }
+@keyframes callout-line { to { opacity: 1; transform: rotate(var(--leader-angle, 0deg)) scaleX(1); } }
+@keyframes callout-name { to { opacity: 1; transform: translateY(0); } }
+@keyframes sensor-pulse {
+  0%, 100% { box-shadow: 0 0 0 4px rgb(56 189 248 / 12%), 0 2px 6px rgb(11 37 69 / 16%); }
+  50% { box-shadow: 0 0 0 8px rgb(56 189 248 / 4%), 0 2px 6px rgb(11 37 69 / 16%); }
+}
+/* The supplied car video loops for 15 seconds. These sensor points follow that
+   same rotation cycle so their labels travel with the corresponding markers. */
+@keyframes hero-pin-parking {
+  0% { left: 72%; top: 54%; }
+  12.5% { left: 50%; top: 50%; }
+  25% { left: 28%; top: 54%; }
+  37.5% { left: 42%; top: 54%; }
+  50% { left: 50%; top: 52%; opacity: 0.25; }
+  62.5% { left: 58%; top: 54%; opacity: 1; }
+  75% { left: 72%; top: 54%; }
+  87.5% { left: 62%; top: 52%; }
+  100% { left: 72%; top: 54%; }
+}
+@keyframes hero-pin-motion {
+  0% { left: 50%; top: 40%; }
+  12.5% { left: 50%; top: 38%; }
+  25% { left: 50%; top: 40%; }
+  37.5% { left: 50%; top: 42%; }
+  50% { left: 50%; top: 40%; }
+  62.5% { left: 50%; top: 42%; }
+  75% { left: 50%; top: 40%; }
+  87.5% { left: 50%; top: 38%; }
+  100% { left: 50%; top: 40%; }
+}
+@keyframes hero-pin-door {
+  0% { left: 58%; top: 56%; opacity: 1; }
+  12.5% { left: 50%; top: 57%; opacity: 0.55; }
+  25% { left: 38%; top: 58%; opacity: 1; }
+  37.5% { left: 50%; top: 57%; opacity: 0.55; }
+  50% { left: 58%; top: 56%; opacity: 0.35; }
+  62.5% { left: 50%; top: 57%; opacity: 0.55; }
+  75% { left: 38%; top: 58%; opacity: 1; }
+  87.5% { left: 50%; top: 57%; opacity: 0.55; }
+  100% { left: 58%; top: 56%; opacity: 1; }
+}
+@keyframes hero-pin-gas {
+  0% { left: 31%; top: 57%; }
+  12.5% { left: 39%; top: 57%; }
+  25% { left: 50%; top: 58%; }
+  37.5% { left: 62%; top: 57%; }
+  50% { left: 69%; top: 57%; }
+  62.5% { left: 62%; top: 58%; }
+  75% { left: 50%; top: 57%; }
+  87.5% { left: 39%; top: 58%; }
+  100% { left: 31%; top: 57%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-sensor-marker, .hero-sensor-dot { animation: none; }
+  .hero-sensor-leader { opacity: 1; transform: rotate(var(--leader-angle, 0deg)) scaleX(1); }
+  .hero-sensor-name { opacity: 1; transform: none; }
+}
+
+/* Customer login: wrong-code shake + gently pulsing "Needs attention" banner (both motion-safe only) */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+@keyframes attention {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(245 158 11 / 0); }
+  50% { box-shadow: 0 0 0 6px rgb(245 158 11 / 0.18); }
+}

@@ -1,0 +1,105 @@
+/* Vertical reminder timeline.
+   Colours: teal for sent reminders, indigo for text, soft slate for pending. */
+
+.timeline {
+    list-style: none;
+    margin: 0;
+    padding: 8px 20px 12px;
+}
+
+.step {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+}
+
+/* Left rail holds the circle and the vertical line below it */
+.rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40px;
+    flex-shrink: 0;
+}
+
+.circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    box-sizing: border-box;
+}
+
+.circle.completed {
+    background: linear-gradient(135deg, #0f766e, #2dd4bf);
+    color: #ffffff;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(13, 148, 136, 0.35);
+}
+
+.circle.pending {
+    background: #eef2ff;
+    border: 2px dashed #a5b4fc;
+    color: #4338ca;
+}
+
+/* Vertical line between two steps */
+.connector {
+    width: 4px;
+    flex: 1;
+    min-height: 22px;
+    margin: 4px 0;
+    border-radius: 4px;
+    background: #e2e8f0;
+}
+
+.connector.completed {
+    background: linear-gradient(180deg, #14b8a6, #5eead4);
+}
+
+/* Right side: label and status pill on one line */
+.content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 40px;
+    margin-bottom: 26px;
+    padding: 0 14px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border-left: 4px solid #c7d2fe;
+}
+
+.step:last-child .content {
+    margin-bottom: 0;
+}
+
+.milestone-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #312e81;
+}
+
+.status {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.completed-text {
+    background: #ccfbf1;
+    color: #0f766e;
+}
+
+.pending-text {
+    background: #e0e7ff;
+    color: #4338ca;
+}

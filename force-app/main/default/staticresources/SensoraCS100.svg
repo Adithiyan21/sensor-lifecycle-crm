@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Sensora CS100 parking sensor">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8f4ff"/><stop offset="1" stop-color="#b8d7f6"/></linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b7c5d7"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c2b50"/><stop offset="1" stop-color="#1d5b9e"/></linearGradient>
+    <radialGradient id="lens"><stop offset="0" stop-color="#9ff7ed"/><stop offset=".38" stop-color="#1679d4"/><stop offset="1" stop-color="#0a2444"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-35%" width="160%" height="190%"><feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#072448" flood-opacity=".28"/></filter>
+  </defs>
+  <ellipse cx="205" cy="220" rx="112" ry="18" fill="#0b5cab" opacity=".12"/>
+  <g filter="url(#shadow)" transform="rotate(-8 200 130)">
+    <path d="M116 91 137 73h158l-20 19z" fill="#fff" stroke="#c8d7e8"/>
+    <path d="M275 92 295 73v89l-20 19z" fill="url(#side)" stroke="#174c80"/>
+    <rect x="105" y="91" width="170" height="88" rx="18" fill="url(#shell)" stroke="#a9bdd3" stroke-width="2"/>
+    <rect x="115" y="101" width="150" height="68" rx="12" fill="url(#bg)" opacity=".78"/>
+    <circle cx="158" cy="135" r="25" fill="#203850"/><circle cx="158" cy="135" r="19" fill="url(#lens)"/><circle cx="158" cy="135" r="7" fill="#c7fff9" opacity=".85"/>
+    <circle cx="222" cy="135" r="25" fill="#203850"/><circle cx="222" cy="135" r="19" fill="url(#lens)"/><circle cx="222" cy="135" r="7" fill="#c7fff9" opacity=".85"/>
+    <circle cx="190" cy="104" r="4" fill="#30d6ac"/>
+    <path d="M276 108 288 96M276 125 288 113M276 142 288 130M276 159 288 147" stroke="#7ed9ff" stroke-width="3" stroke-linecap="round" opacity=".82"/>
+    <path d="M144 184h90" stroke="#7b91a9" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+  </g>
+  <text x="20" y="244" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0d3a75">SENSORA · CS100</text>
+</svg>

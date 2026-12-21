@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Emails Sent</masterLabel>
+    <description>Saved copies of sent emails. On a record page: that record's emails (Contact: only that contact). Elsewhere: newest emails in the org.</description>
+    <targets>
+        <target>lightning__RecordPage</target>
+        <target>lightning__AppPage</target>
+        <target>lightning__HomePage</target>
+        <target>lightning__Tab</target>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__AppPage,lightning__HomePage">
+            <property name="maxRows" type="Integer" label="Emails to Show" default="50" min="1" max="200" />
+        </targetConfig>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="recordId" type="String" label="Record ID" default="{!recordId}" />
+            <property name="maxRows" type="Integer" label="Emails to Show" default="50" min="1" max="200" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

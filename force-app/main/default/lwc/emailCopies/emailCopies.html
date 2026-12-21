@@ -1,0 +1,122 @@
+<template>
+    <lightning-card icon-name="standard:email">
+        <!-- Title with count badge -->
+        <div slot="title" class="slds-grid slds-grid_vertical-align-center">
+            <span class="slds-m-right_x-small">Emails sent</span>
+            <lightning-badge label={count} data-id="count"></lightning-badge>
+        </div>
+        <lightning-button-icon
+            slot="actions"
+            icon-name="utility:refresh"
+            alternative-text="Refresh"
+            title="Refresh"
+            onclick={handleRefresh}
+        ></lightning-button-icon>
+
+        <div class="slds-card__body_inner">
+            <template lwc:if={isLoading}>
+                <div class="slds-is-relative slds-p-vertical_large">
+                    <lightning-spinner alternative-text="Loading emails" size="small"></lightning-spinner>
+                </div>
+            </template>
+
+            <!-- Error state -->
+            <template lwc:if={errorMessage}>
+                <div class="slds-text-color_error slds-p-vertical_small" role="alert" data-id="error">
+                    Could not load emails: {errorMessage}
+                </div>
+            </template>
+
+            <!-- Empty state -->
+            <template lwc:if={isEmpty}>
+                <p class="slds-text-color_weak slds-p-vertical_small" data-id="empty">No emails yet</p>
+            </template>
+
+            <!-- List -->
+            <template lwc:if={hasEmails}>
+                <ul class="slds-has-dividers_bottom-space">
+                    <template for:each={emails} for:item="email">
+                        <li key={email.id} class="slds-item slds-grid slds-grid_vertical-align-center">
+                            <div
+                                class="email-row slds-col slds-grow slds-truncate"
+                                role="link"
+                                tabindex="0"
+                                aria-label={email.ariaLabel}
+                                data-id={email.id}
+                                onclick={handleOpen}
+                                onkeydown={handleRowKeydown}
+                            >
+                                <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center">
+                                    <span class="slds-text-heading_small slds-truncate email-subject" title={email.subject}>
+                                        {email.subject}
+                                    </span>
+                                    <span class={email.statusClass}>{email.statusLabel}</span>
+                                </div>
+                                <div class="slds-text-body_small slds-text-color_weak slds-truncate">
+                                    To: {email.toAddress}
+                                </div>
+                                <div class="slds-text-body_small slds-text-color_weak">
+                                    <lightning-formatted-date-time
+                                        value={email.sentOn}
+                                        year="numeric"
+                                        month="short"
+                                        day="2-digit"
+                                        hour="2-digit"
+                                        minute="2-digit"
+                                    ></lightning-formatted-date-time>
+                                </div>
+                            </div>
+                            <lightning-button-icon
+                                class="slds-m-left_x-small"
+                                icon-name="utility:preview"
+                                variant="bare"
+                                alternative-text="Preview"
+                                title="Preview"
+                                data-id={email.id}
+                                onclick={handlePreview}
+                            ></lightning-button-icon>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+        </div>
+    </lightning-card>
+
+    <!-- Preview window -->
+    <template lwc:if={isPreviewOpen}>
+        <section
+            role="dialog"
+            tabindex="-1"
+            aria-modal="true"
+            aria-label="Email preview"
+            class="slds-modal slds-fade-in-open"
+            onkeydown={handleModalKeydown}
+        >
+            <div class="slds-modal__container">
+                <button class="slds-button slds-button_icon slds-modal__close" title="Close" onclick={closePreview}>
+                    <lightning-icon icon-name="utility:close" size="small" variant="inverse" alternative-text="Close"></lightning-icon>
+                </button>
+                <div class="slds-modal__header">
+                    <h2 class="slds-modal__title slds-hyphenate">{previewSubject}</h2>
+                </div>
+                <div class="slds-modal__content slds-p-around_medium">
+                    <template lwc:if={isPreviewLoading}>
+                        <div class="slds-is-relative slds-p-vertical_large">
+                            <lightning-spinner alternative-text="Loading email" size="small"></lightning-spinner>
+                        </div>
+                    </template>
+                    <template lwc:if={previewError}>
+                        <p class="slds-text-color_error" role="alert">{previewError}</p>
+                    </template>
+                    <template lwc:if={previewBody}>
+                        <lightning-formatted-rich-text value={previewBody}></lightning-formatted-rich-text>
+                    </template>
+                </div>
+                <div class="slds-modal__footer">
+                    <lightning-button label="Close" onclick={closePreview}></lightning-button>
+                </div>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open" role="presentation"></div>
+    </template>
+</template>

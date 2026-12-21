@@ -1,0 +1,50 @@
+<template>
+    <section class="card hero">
+        <span class="avatar" aria-hidden="true">{initials}</span>
+        <div>
+            <h2 class="hero-name">{displayName}</h2>
+            <p class="muted">{subtitle}</p>
+        </div>
+    </section>
+
+    <div class="grid">
+        <section class="card">
+            <div class="card-head">
+                <div>
+                    <h2 class="card-title">Contact details</h2>
+                    <p class="card-sub">The person registered for this login</p>
+                </div>
+                <lightning-icon icon-name="utility:user" size="x-small" class="head-icon" alternative-text=""></lightning-icon>
+            </div>
+            <dl class="rows">
+                <template for:each={contactRows} for:item="r">
+                    <div key={r.key} class="row"><dt>{r.label}</dt><dd>{r.value}</dd></div>
+                </template>
+            </dl>
+        </section>
+
+        <section class="card">
+            <div class="card-head">
+                <div>
+                    <h2 class="card-title">Account information</h2>
+                    <p class="card-sub">The organisation your sensors are registered to</p>
+                </div>
+                <lightning-icon icon-name="utility:company" size="x-small" class="head-icon" alternative-text=""></lightning-icon>
+            </div>
+            <dl class="rows">
+                <template for:each={accountRows} for:item="r">
+                    <div key={r.key} class="row"><dt>{r.label}</dt><dd>{r.value}</dd></div>
+                </template>
+            </dl>
+        </section>
+    </div>
+
+    <section class="card note">
+        <lightning-icon icon-name="utility:info" size="x-small" alternative-text=""></lightning-icon>
+        <p>
+            Need to change these details? Contact us at
+            <a href={phoneHref}>{supportPhone}</a> or <a href={mailHref}>{supportEmail}</a>
+            and we'll update your records.
+        </p>
+    </section>
+</template>

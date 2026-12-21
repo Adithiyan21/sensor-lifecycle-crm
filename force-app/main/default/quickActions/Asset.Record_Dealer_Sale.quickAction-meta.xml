@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Records the sale of in-stock sensors from this sensor&apos;s dealer to an end customer. Shown only when the sensor&apos;s status is In Dealer Stock.</description>
+    <flowDefinition>DLR_SCR_Record_Dealer_Sale</flowDefinition>
+    <label>Record Dealer Sale</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

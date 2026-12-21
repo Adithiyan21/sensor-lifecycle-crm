@@ -1,0 +1,19 @@
+.email-row {
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 0.25rem;
+}
+
+.email-row:hover,
+.email-row:focus {
+    background: var(--slds-g-color-neutral-base-95, #f3f3f3);
+    outline: none;
+}
+
+.email-row:focus-visible {
+    box-shadow: 0 0 0 2px var(--slds-g-color-brand-base-50, #0176d3);
+}
+
+.email-subject {
+    max-width: 75%;
+}

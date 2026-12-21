@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Creates a synced Draft quote with all opportunity products (flow OPP_SCR_Create_Quote).</description>
+    <flowDefinition>OPP_SCR_Create_Quote</flowDefinition>
+    <label>Create Quotation</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

@@ -1,0 +1,94 @@
+<template>
+    <div class="portal">
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true">{brandInitial}</span>
+                <div>
+                    <p class="brand-name">{brandName}</p>
+                    <p class="brand-sub">Customer Portal</p>
+                </div>
+            </div>
+
+            <nav class="nav" aria-label="Portal sections">
+                <ul>
+                    <template for:each={nav} for:item="item">
+                        <li key={item.id}>
+                            <button type="button" class={item.cls} data-id={item.id} aria-current={item.ariaCurrent} onclick={handleNav}>
+                                <lightning-icon icon-name={item.icon} size="x-small" class="nav-icon" alternative-text=""></lightning-icon>
+                                <span class="nav-label">{item.label}</span>
+                                <template lwc:if={item.badge}>
+                                    <span class="nav-badge" aria-label="open requests">{item.badge}</span>
+                                </template>
+                            </button>
+                        </li>
+                    </template>
+                </ul>
+            </nav>
+
+            <div class="help">
+                <p class="help-title">Need help?</p>
+                <p class="help-text">Our support team is here for your sensors.</p>
+                <a class="help-link" href={phoneHref}>{supportPhone}</a>
+                <a class="help-link" href={mailHref}>{supportEmail}</a>
+            </div>
+        </aside>
+
+        <main class="content">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">{greeting}</p>
+                    <h1 class="title">{section.label}</h1>
+                    <p class="blurb">{section.blurb}</p>
+                </div>
+                <div class="topbar-right">
+                    <template lwc:if={refreshing}>
+                        <span class="syncing" role="status">Updating…</span>
+                    </template>
+                    <template lwc:if={accountName}>
+                        <div class="account-chip">
+                            <span class="avatar" aria-hidden="true">{initials}</span>
+                            <span class="account-name">{accountName}</span>
+                        </div>
+                    </template>
+                </div>
+            </header>
+
+            <template lwc:if={loading}>
+                <div class="skeleton" role="status" aria-live="polite">
+                    <span class="sr-only">Loading your portal…</span>
+                    <div class="sk-row">
+                        <div class="sk sk-card"></div><div class="sk sk-card"></div><div class="sk sk-card"></div><div class="sk sk-card"></div>
+                    </div>
+                    <div class="sk sk-panel"></div>
+                </div>
+            </template>
+            <template lwc:elseif={error}>
+                <div class="error-card" role="alert">
+                    <lightning-icon icon-name="utility:warning" size="small" class="error-icon" alternative-text="Error"></lightning-icon>
+                    <div>
+                        <p class="error-title">We couldn't load your portal</p>
+                        <p class="error-text">{error}</p>
+                        <button type="button" class="retry" onclick={handleRetry}>Try again</button>
+                    </div>
+                </div>
+            </template>
+            <template lwc:else>
+                <template lwc:if={isDashboard}>
+                    <c-portal-dashboard data={data} onnavigate={handleNavigate}></c-portal-dashboard>
+                </template>
+                <template lwc:elseif={isAssets}>
+                    <c-portal-assets data={data} onnavigate={handleNavigate}></c-portal-assets>
+                </template>
+                <template lwc:elseif={isOrders}>
+                    <c-portal-orders data={data}></c-portal-orders>
+                </template>
+                <template lwc:elseif={isService}>
+                    <c-portal-service-requests data={data} preselect-asset-id={preselectAssetId} onrequestcreated={handleRequestCreated}></c-portal-service-requests>
+                </template>
+                <template lwc:elseif={isProfile}>
+                    <c-portal-profile data={data} support-phone={supportPhone} support-email={supportEmail}></c-portal-profile>
+                </template>
+            </template>
+        </main>
+    </div>
+</template>

@@ -1,0 +1,31 @@
+<template>
+    <lightning-card title="Asset Reminder Tracker" icon-name="standard:asset_object">
+
+        <!-- Vertical timeline: one row per reminder, 15 days at the top down to 1 day -->
+        <ul class="timeline">
+            <template for:each={reminders} for:item="reminder">
+                <li key={reminder.label} class="step">
+
+                    <!-- Left rail: circle, then a line down to the next step -->
+                    <div class="rail">
+                        <div class={reminder.circleClass}>
+                            <template if:true={reminder.completed}>✓</template>
+                            <template if:false={reminder.completed}>{reminder.day}</template>
+                        </div>
+                        <template if:false={reminder.isLast}>
+                            <div class={reminder.connectorClass}></div>
+                        </template>
+                    </div>
+
+                    <!-- Right side: reminder name and status pill -->
+                    <div class="content">
+                        <span class="milestone-label">{reminder.label} Reminder</span>
+                        <span class={reminder.statusClass}>{reminder.status}</span>
+                    </div>
+
+                </li>
+            </template>
+        </ul>
+
+    </lightning-card>
+</template>

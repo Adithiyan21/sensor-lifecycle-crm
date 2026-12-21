@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Creates a payment record and emails a 15-minute Razorpay link to the Bill To contact. Max 3 attempts per order.</description>
+    <flowDefinition>ORD_SCR_Generate_Payment_Link</flowDefinition>
+    <label>Generate Payment Link</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

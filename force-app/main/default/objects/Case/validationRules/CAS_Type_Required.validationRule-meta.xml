@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CAS_Type_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISBLANK(TEXT(Type)), OR(ISNEW(), ISCHANGED(Type)))</errorConditionFormula>
+    <errorMessage>Select a Case Type (Service or Renewal).</errorMessage>
+</ValidationRule>

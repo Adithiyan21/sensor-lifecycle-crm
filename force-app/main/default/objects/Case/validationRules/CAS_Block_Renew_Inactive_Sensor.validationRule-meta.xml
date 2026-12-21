@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CAS_Block_Renew_Inactive_Sensor</fullName>
+    <active>true</active>
+    <description>A sensor that is already Renewed or Cancelled cannot be renewed again.</description>
+    <errorConditionFormula>AND(
+  ISCHANGED(Renewal_Decision__c),
+  ISPICKVAL(Renewal_Decision__c, &apos;Renew&apos;),
+  OR(ISPICKVAL(Asset.Status, &apos;Renewed&apos;), ISPICKVAL(Asset.Status, &apos;Cancelled&apos;))
+)</errorConditionFormula>
+    <errorDisplayField>Renewal_Decision__c</errorDisplayField>
+    <errorMessage>This sensor is already Renewed or Cancelled and cannot be renewed again.</errorMessage>
+</ValidationRule>

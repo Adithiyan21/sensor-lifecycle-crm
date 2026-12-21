@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LEAD_State_On_Qualify</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(AND(ISPICKVAL(Status,&quot;Qualified&quot;), ISBLANK(State)), AND(IsConverted, NOT(PRIORVALUE(IsConverted)), OR(ISBLANK(TRIM(Street)), ISBLANK(TRIM(City)), ISBLANK(TRIM(State)), ISBLANK(TRIM(PostalCode)), ISBLANK(TRIM(Country)))))</errorConditionFormula>
+    <errorMessage>State is required for qualification. To convert this lead, enter Street, City, State/Province, Postal Code and Country.</errorMessage>
+</ValidationRule>

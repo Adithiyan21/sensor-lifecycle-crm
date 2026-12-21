@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Set_Scheduling_Fields</name>
+        <label>Set Scheduling Fields</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.FSL__Auto_Schedule__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>$Record.FSL__Scheduling_Policy_Used__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>fxPolicyId</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>$Record.EarliestStartTime</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>fxEarliestStart</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>$Record.DueDate</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>fxDueDate</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description>Before a Service Appointment is created: Auto Schedule = true, Scheduling Policy = Customer First, and if blank, Earliest Start = now and Due Date = now + 7 days, so Field Service books a technician automatically.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>fxDueDate</name>
+        <dataType>DateTime</dataType>
+        <expression>BLANKVALUE({!$Record.DueDate}, BLANKVALUE({!$Record.EarliestStartTime}, NOW()) + 7)</expression>
+    </formulas>
+    <formulas>
+        <name>fxEarliestStart</name>
+        <dataType>DateTime</dataType>
+        <expression>BLANKVALUE({!$Record.EarliestStartTime}, NOW())</expression>
+    </formulas>
+    <formulas>
+        <name>fxPolicyId</name>
+        <dataType>String</dataType>
+        <expression>BLANKVALUE({!$Record.FSL__Scheduling_Policy_Used__c}, &apos;a0yC40000011YblIAE&apos;)</expression>
+    </formulas>
+    <interviewLabel>SA_RT_Set_Auto_Schedule_And_Policy {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>SA_RT_Set_Auto_Schedule_And_Policy</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Set_Scheduling_Fields</targetReference>
+        </connector>
+        <object>ServiceAppointment</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

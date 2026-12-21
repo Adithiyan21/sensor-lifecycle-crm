@@ -1,0 +1,41 @@
+@import 'c/portalStyles';
+
+.hero {
+    display: flex; align-items: center; gap: 1rem;
+    padding: 1.25rem;
+    background: linear-gradient(110deg, #f0f9ff 0%, #ffffff 60%);
+}
+.avatar {
+    width: 3.5rem; height: 3.5rem; border-radius: 50%;
+    display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--sp-sky, #38bdf8), var(--sp-blue, #1769e0));
+    color: #ffffff; font-weight: 800; font-size: 1.125rem;
+}
+.hero-name { margin: 0; font-size: 1.25rem; font-weight: 800; color: var(--sp-ink, #0b2545); }
+.hero p { margin: 0.125rem 0 0; }
+
+.grid { margin-top: 1rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.head-icon { --slds-c-icon-color-foreground-default: var(--sp-blue, #1769e0); }
+.rows { margin: 0; padding: 0.25rem 0; }
+.row {
+    display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1rem;
+    padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--sp-line, #e2e8f0);
+}
+.row:last-child { border-bottom: none; }
+.row dt { color: var(--sp-muted, #64748b); font-weight: 600; }
+.row dd { margin: 0; color: var(--sp-ink, #0b2545); word-break: break-word; }
+
+.note {
+    margin-top: 1rem;
+    display: flex; align-items: flex-start; gap: 0.625rem;
+    padding: 1rem 1.25rem;
+    background: var(--sp-surface, #f8fbff);
+    --slds-c-icon-color-foreground-default: var(--sp-blue, #1769e0);
+}
+.note p { margin: 0; color: var(--sp-muted, #64748b); }
+.note a { color: var(--sp-blue, #1769e0); font-weight: 600; }
+
+@media (max-width: 860px) {
+    .grid { grid-template-columns: 1fr; }
+    .row { grid-template-columns: 1fr; gap: 0.125rem; }
+}

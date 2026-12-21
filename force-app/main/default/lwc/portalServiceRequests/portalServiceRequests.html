@@ -1,0 +1,161 @@
+<template>
+    <div class="layout">
+        <section class="card form-card">
+            <div class="card-head">
+                <div>
+                    <h2 class="card-title">Raise a service request</h2>
+                    <p class="card-sub">Choose the sensor and tell us what's wrong</p>
+                </div>
+            </div>
+            <div class="card-body">
+                <template lwc:if={success}>
+                    <div class="notice notice-success" role="status">
+                        <lightning-icon icon-name="utility:success" size="x-small" alternative-text=""></lightning-icon>
+                        <span>{success}</span>
+                    </div>
+                </template>
+                <template lwc:if={formError}>
+                    <div class="notice notice-error" role="alert">
+                        <lightning-icon icon-name="utility:error" size="x-small" alternative-text=""></lightning-icon>
+                        <span>{formError}</span>
+                    </div>
+                </template>
+
+                <template lwc:if={hasAssets}>
+                    <form class="form" novalidate onsubmit={handleSubmit}>
+                        <lightning-combobox
+                            name="asset"
+                            label="Sensor"
+                            placeholder="Select a registered sensor"
+                            options={assetOptions}
+                            value={assetId}
+                            onchange={handleAsset}
+                            message-when-value-missing="Please select the sensor that needs service."
+                            required>
+                        </lightning-combobox>
+
+                        <template lwc:if={selectedAsset}>
+                            <div class="asset-preview">
+                                <span class="asset-icon" aria-hidden="true"><lightning-icon icon-name="utility:pulse" size="x-small" alternative-text=""></lightning-icon></span>
+                                <div class="asset-text">
+                                    <p class="cell-strong">{selectedAsset.product}</p>
+                                    <p class="cell-sub">Serial <span class="mono">{selectedAsset.serial}</span> · Expires {selectedAsset.expires}</p>
+                                </div>
+                                <span class={selectedAsset.pill}>{selectedAsset.status}</span>
+                            </div>
+                        </template>
+
+                        <lightning-combobox
+                            name="category"
+                            label="Issue category"
+                            placeholder="Select a category"
+                            options={categoryOptions}
+                            value={category}
+                            onchange={handleCategory}
+                            message-when-value-missing="Please choose an issue category."
+                            required>
+                        </lightning-combobox>
+
+                        <div>
+                            <lightning-input
+                                name="subject"
+                                label="Issue subject"
+                                placeholder="e.g. Sensor shows no reading"
+                                value={subject}
+                                max-length="255"
+                                onchange={handleSubject}
+                                message-when-value-missing="Please enter a short subject."
+                                required>
+                            </lightning-input>
+                            <p class="counter">{subjectCount}</p>
+                        </div>
+
+                        <lightning-textarea
+                            name="description"
+                            label="Problem description"
+                            placeholder="What happened, when it started, and anything you've already tried."
+                            value={description}
+                            max-length="32000"
+                            onchange={handleDescription}
+                            message-when-value-missing="Please describe the problem."
+                            class="description"
+                            required>
+                        </lightning-textarea>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary submit" disabled={submitting}>
+                                <template lwc:if={submitting}>
+                                    <span class="spinner" aria-hidden="true"></span>
+                                </template>
+                                {submitLabel}
+                            </button>
+                            <p class="muted fine">Your request is linked to your account automatically.</p>
+                        </div>
+                    </form>
+                </template>
+                <template lwc:else>
+                    <div class="empty">
+                        <span class="empty-icon"><lightning-icon icon-name="utility:pulse" size="small" alternative-text=""></lightning-icon></span>
+                        <p class="empty-title">No eligible sensors</p>
+                        <p>Service requests can be raised for active sensors registered to your account. Please contact support if a sensor is missing.</p>
+                    </div>
+                </template>
+            </div>
+        </section>
+
+        <section class="card list-card">
+            <div class="card-head">
+                <div>
+                    <h2 class="card-title">My service requests</h2>
+                    <p class="card-sub">Track the status of every request</p>
+                </div>
+                <div class="chips" role="group" aria-label="Filter requests">
+                    <template for:each={views} for:item="v">
+                        <button key={v.id} type="button" class={v.cls} data-id={v.id} aria-pressed={v.pressed} onclick={handleView}>{v.text}</button>
+                    </template>
+                </div>
+            </div>
+
+            <template lwc:if={hasRequests}>
+                <ul class="requests">
+                    <template for:each={requests} for:item="c">
+                        <li key={c.id} class="request">
+                            <div class="request-top">
+                                <span class="case-no mono">#{c.caseNumber}</span>
+                                <span class={c.pill}>{c.status}</span>
+                            </div>
+                            <p class="request-subject">{c.subjectText}</p>
+                            <p class="cell-sub">{c.assetText}</p>
+                            <div class="request-meta">
+                                <template lwc:if={c.category}><span class="tag">{c.category}</span></template>
+                                <span class="muted">Raised {c.created}</span>
+                                <span class="muted">Updated {c.updated}</span>
+                            </div>
+                            <template lwc:if={c.hasVisit}>
+                                <div class="visit">
+                                    <lightning-icon icon-name="utility:custom_apps" size="xx-small" alternative-text=""></lightning-icon>
+                                    <span>Technician visit {c.workOrderNumber}</span>
+                                    <span class={c.visitPill}>{c.workOrderStatus}</span>
+                                </div>
+                            </template>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+            <template lwc:elseif={hasAnyCase}>
+                <div class="empty">
+                    <span class="empty-icon"><lightning-icon icon-name="utility:filterList" size="small" alternative-text=""></lightning-icon></span>
+                    <p class="empty-title">Nothing in this view</p>
+                    <p>Switch the filter to see your other requests.</p>
+                </div>
+            </template>
+            <template lwc:else>
+                <div class="empty">
+                    <span class="empty-icon"><lightning-icon icon-name="utility:case" size="small" alternative-text=""></lightning-icon></span>
+                    <p class="empty-title">No service requests yet</p>
+                    <p>Requests you raise will appear here with their status.</p>
+                </div>
+            </template>
+        </section>
+    </div>
+</template>

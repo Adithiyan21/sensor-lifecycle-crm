@@ -1,0 +1,22 @@
+// Product-specific procedural models used by the 3D preview in product details.
+export const PRODUCT_MODEL_TYPES = {
+  LS100: 'level-float',
+  LS200: 'level-ultrasonic',
+  LS300: 'level-radar',
+  AS100: 'car-oxygen',
+  AS200: 'car-abs',
+  AS300: 'car-tpms',
+  AS400: 'car-airflow',
+  BS100: 'bike-throttle',
+  BS200: 'bike-crankshaft',
+  BS300: 'bike-fuel',
+  BS400: 'bike-temperature',
+  FS100: 'food-ph',
+  FS200: 'food-conductivity',
+  FS300: 'food-brix',
+  FS400: 'food-flow',
+  LAB100: 'lab-ph',
+  LAB200: 'lab-oxygen',
+  LAB300: 'lab-turbidity',
+  LAB400: 'lab-conductivity',
+}

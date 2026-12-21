@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AST_Expiry_After_Install</fullName>
+    <active>true</active>
+    <description>The expiry date must be after the installation date.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(InstallDate)), NOT(ISBLANK(UsageEndDate)), UsageEndDate &lt;= InstallDate)</errorConditionFormula>
+    <errorDisplayField>UsageEndDate</errorDisplayField>
+    <errorMessage>The expiry date must be after the installation date.</errorMessage>
+</ValidationRule>

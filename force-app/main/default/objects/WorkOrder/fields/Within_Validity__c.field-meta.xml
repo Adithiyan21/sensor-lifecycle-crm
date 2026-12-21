@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Within_Validity__c</fullName>
+    <description>True when the sensor&apos;s expiry date is today or later. Used to decide whether a repair is free or chargeable.</description>
+    <formula>AND(NOT(ISBLANK(Asset.UsageEndDate)), Asset.UsageEndDate &gt;= TODAY())</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Within Validity</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

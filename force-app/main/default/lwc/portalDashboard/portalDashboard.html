@@ -1,0 +1,113 @@
+<template>
+    <section class="stats" aria-label="Summary">
+        <template for:each={stats} for:item="s">
+            <button key={s.id} type="button" class={s.cls} data-section={s.section} onclick={handleStat}>
+                <span class="stat-icon"><lightning-icon icon-name={s.icon} size="small" alternative-text=""></lightning-icon></span>
+                <span class="stat-value">{s.value}</span>
+                <span class="stat-label">{s.label}</span>
+                <span class="stat-hint">{s.hint}</span>
+            </button>
+        </template>
+    </section>
+
+    <div class="cta card">
+        <div>
+            <p class="cta-title">Something not working?</p>
+            <p class="cta-text">Raise a service request for any of your registered sensors and track it here.</p>
+        </div>
+        <button type="button" class="btn btn-primary" onclick={handleRaise}>
+            <lightning-icon icon-name="utility:add" size="xx-small" variant="inverse" alternative-text=""></lightning-icon>
+            Raise a service request
+        </button>
+    </div>
+
+    <div class="grid">
+        <section class="card">
+            <div class="card-head">
+                <div>
+                    <h2 class="card-title">Expiring soon</h2>
+                    <p class="card-sub">Sensors whose service period ends shortly</p>
+                </div>
+                <button type="button" class="btn btn-link" onclick={handleAllAssets}>All sensors</button>
+            </div>
+            <template lwc:if={hasExpiring}>
+                <ul class="list">
+                    <template for:each={expiring} for:item="a">
+                        <li key={a.id} class="list-row">
+                            <div class="list-main">
+                                <p class="cell-strong">{a.title}</p>
+                                <p class="cell-sub mono">{a.serial}</p>
+                            </div>
+                            <div class="list-side">
+                                <span class="pill pill-warning">{a.left}</span>
+                                <span class="cell-sub">Ends {a.expires}</span>
+                            </div>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+            <template lwc:else>
+                <div class="empty">
+                    <span class="empty-icon"><lightning-icon icon-name="utility:success" size="small" alternative-text=""></lightning-icon></span>
+                    <p class="empty-title">Nothing expiring soon</p>
+                    <p>All your sensors are covered for now.</p>
+                </div>
+            </template>
+        </section>
+
+        <section class="card">
+            <div class="card-head">
+                <div>
+                    <h2 class="card-title">Recent activity</h2>
+                    <p class="card-sub">Latest updates on your account</p>
+                </div>
+            </div>
+            <template lwc:if={hasActivity}>
+                <ol class="timeline">
+                    <template for:each={activity} for:item="a">
+                        <li key={a.key}>
+                            <button type="button" class="tl-item" data-section={a.section} onclick={handleActivity}>
+                                <span class={a.dotCls}><lightning-icon icon-name={a.icon} size="xx-small" alternative-text=""></lightning-icon></span>
+                                <span class="tl-text">
+                                    <span class="cell-strong">{a.title}</span>
+                                    <span class="cell-sub">{a.detail}</span>
+                                </span>
+                                <span class="tl-when">{a.when}</span>
+                            </button>
+                        </li>
+                    </template>
+                </ol>
+            </template>
+            <template lwc:else>
+                <div class="empty">
+                    <span class="empty-icon"><lightning-icon icon-name="utility:clock" size="small" alternative-text=""></lightning-icon></span>
+                    <p class="empty-title">No activity yet</p>
+                    <p>Installations, orders and service requests will appear here.</p>
+                </div>
+            </template>
+        </section>
+    </div>
+
+    <template lwc:if={hasRecentCases}>
+        <section class="card open-cases">
+            <div class="card-head">
+                <div>
+                    <h2 class="card-title">Open service requests</h2>
+                    <p class="card-sub">Requests our team is working on</p>
+                </div>
+                <button type="button" class="btn btn-link" onclick={handleAllCases}>View all</button>
+            </div>
+            <ul class="list">
+                <template for:each={recentCases} for:item="c">
+                    <li key={c.id} class="list-row">
+                        <div class="list-main">
+                            <p class="cell-strong">{c.subject}</p>
+                            <p class="cell-sub">Case {c.caseNumber}</p>
+                        </div>
+                        <span class={c.pill}>{c.status}</span>
+                    </li>
+                </template>
+            </ul>
+        </section>
+    </template>
+</template>

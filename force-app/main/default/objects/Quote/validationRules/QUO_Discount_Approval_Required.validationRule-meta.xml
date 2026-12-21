@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QUO_Discount_Approval_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  Discount &gt; 0.10,
+  NOT(Manager_Approved__c),
+  OR(
+    ISPICKVAL(Status, &quot;Presented&quot;),
+    ISPICKVAL(Status, &quot;Accepted&quot;)
+  )
+)</errorConditionFormula>
+    <errorMessage>The discount is more than 10%. Get manager approval before setting the quote to Presented or Accepted.</errorMessage>
+</ValidationRule>

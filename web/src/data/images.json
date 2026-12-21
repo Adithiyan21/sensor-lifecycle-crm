@@ -1,0 +1,2276 @@
+{
+  "slots": {
+    "hero-parking": {
+      "query": "underground parking garage",
+      "chosen": 2,
+      "options": [
+        {
+          "file": "/images/hero-parking-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/hero-parking-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/hero-parking-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/hero-parking-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1283,
+          "bytes": 286124,
+          "quality": 80,
+          "alt": "Entrance to an underground parking garage with a sloped ramp. The walls have red and white diagonal stripes, and there are several traffic signs.",
+          "photographer": "Nilo Velez",
+          "photographerUrl": "https://www.nilovelez.com",
+          "sourceUrl": "https://wordpress.org/photos/photo/1316796768/",
+          "source": "Openverse · wordpress",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JZQCdAGS5qt0+OpdDuAAAzjsIiZjPNQ+0/s1VP9Nu/c86m8HNIRsDbk1nYq0PxI5lQHchf1ZZMWrsRSLirUMAAAA="
+        },
+        {
+          "file": "/images/hero-parking-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/hero-parking-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/hero-parking-2-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/hero-parking-2.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1276,
+          "bytes": 86048,
+          "quality": 80,
+          "alt": "A dimly lit underground parking garage with several empty parking spaces. Concrete columns, some marked with orange paint, are spaced throughout the area. A door and a fire extinguisher are visible on the walls.",
+          "photographer": "Nilo Velez",
+          "photographerUrl": "https://www.nilovelez.com",
+          "sourceUrl": "https://wordpress.org/photos/photo/897665fab3/",
+          "source": "Openverse · wordpress",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABwAwCdASoYABAALrV2u12jqampiYC0SzgABc1vqXGiNlfvB0AA/vkQA9S0nbfgRVmUXxqURsop1BaDN4ybn59HMAA="
+        },
+        {
+          "file": "/images/hero-parking-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/hero-parking-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/hero-parking-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/hero-parking-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1275,
+          "bytes": 281578,
+          "quality": 80,
+          "alt": "File:New shopping center with underground parking garage 'Maagjes Bolwerk' Zwolle - panoramio.jpg",
+          "photographer": "Henk Monster",
+          "photographerUrl": "https://web.archive.org/web/20161030171947/http://www.panoramio.com/user/1100550?with_photo_id=129316971",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=60633139",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYABAAPu1krU2ppaSiMAgBMB2JQBOgBCutEHQbS7Z5cc+9XIAA/t6ejWH0Ysl/sX0lR6lH7iohtmQPvH7Rg7Sn4uRslYgx0jvLWVwyCcyTHi7lv/iESEDbEOMvIf96kM2EmAAA"
+        }
+      ]
+    },
+    "car": {
+      "query": "white suv car parked",
+      "chosen": 2,
+      "options": [
+        {
+          "file": "/images/car-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/car-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/car-1-1024.webp"
+            },
+            {
+              "w": 1632,
+              "file": "/images/car-1.webp"
+            }
+          ],
+          "width": 1632,
+          "height": 1224,
+          "bytes": 300440,
+          "quality": 75,
+          "alt": "A white SUV is parked on rocky ground beside a blue lake in Manang, Nepal. Tall mountains rise in the background, some topped with snow, contrasting with the deep blue sky.",
+          "photographer": "Sakin Shrestha",
+          "photographerUrl": "https://sakinshrestha.com",
+          "sourceUrl": "https://wordpress.org/photos/photo/524697112e/",
+          "source": "Openverse · wordpress",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQBACdASoYABIAPu1kqU2ppaQiMAgBMB2JQBlABDrpG4r8go4gLU5sB7qAAP7NS3ujzIo4n/3SNln/sAW/youXXC0E6vO6uf5KdiCXcSCOtJWXzG8AAA=="
+        },
+        {
+          "file": "/images/car-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/car-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/car-2-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/car-2.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1280,
+          "bytes": 251686,
+          "quality": 75,
+          "alt": "A white SUV is parked on a dirt road with majestic, snow-capped mountains in the background under a clear blue sky, conveying adventure and serenity.",
+          "photographer": "Bijay Karki",
+          "photographerUrl": "https://wordpress.org/photos/author/bijay312/",
+          "sourceUrl": "https://wordpress.org/photos/photo/3616a11544/",
+          "source": "Openverse · wordpress",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBACdASoYABAAPu1kqk4ppaQiMAgBMB2JbACdGvNAT6x7vygBS7HsY58AAP7lz1G/uaTyz9EIY4WG8eHmag6Q50n2HB3b7CR/CWjFsRqjEQYQ4uV9eokiXgOlVas8FfjgAAAA"
+        },
+        {
+          "file": "/images/car-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/car-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/car-3.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 25008,
+          "quality": 80,
+          "alt": "white SUV driving dirt road",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/3292310/free-photo-image-truck-asphalt-automobile",
+          "sourceUrl": "https://www.rawpixel.com/image/3292310/free-photo-image-truck-asphalt-automobile",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASoYABAAPu1orU2ppqSiMAgBMB2JZwABHu8LCZlSuTYgAAD+4mHEQTjlzt29Kru3POeJaYF6HQPuv5CQtaKd9SkAAAA="
+        }
+      ]
+    },
+    "bike": {
+      "query": "motorcycle parked street",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/bike-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/bike-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/bike-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 50652,
+          "quality": 80,
+          "alt": "Red motorcycle parking street",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/3287669/free-photo-image-motorcycle-apparel-automobile",
+          "sourceUrl": "https://www.rawpixel.com/image/3287669/free-photo-image-motorcycle-apparel-automobile",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoYABAAPu1orU6ppiSiMAgBMB2JagABF7T6DQbVMRg93bAA4gTnptX1GTjrhdxgMQWS/K0XtLCNrPdBVsgTIUsOaA4NrNIxMQHTPXbrwhSNkdeGWc2+HnEMeW88YxSewIXKEDsT4oRKKAAA"
+        },
+        {
+          "file": "/images/bike-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/bike-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/bike-2-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/bike-2.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1280,
+          "bytes": 285676,
+          "quality": 75,
+          "alt": "Peugeot Scoot'Elec",
+          "photographer": "Jernej Furman",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=124374891",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=124374891",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYABAAPu1yrU+pp6QiMAgBMB2JZAB3AA2CBWG+45Pya1HQAP7gBahpG66YZO08olDLgzqkIx5zqnI6dBjYr4LCdJYoYXwUfJSCHZysntsUdxVHH2AAAA=="
+        },
+        {
+          "file": "/images/bike-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/bike-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/bike-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/bike-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1080,
+          "bytes": 294318,
+          "quality": 75,
+          "alt": "<div class='fn'> Hawkstone Park International Motocross 2017</div>",
+          "photographer": "Michael Janik",
+          "photographerUrl": "https://500px.com/Milk1a",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=71469001",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYAA4APu1orU6ppiSiMAgBMB2JQBhQBDvokqA2VlWbnw4A/nPe3S8a+L23vzX8Ym04YFV7yihuYZ/6UqPM6Ky+D8GrqAAA"
+        }
+      ]
+    },
+    "sensor-temperature": {
+      "query": "(hand-picked device photos)",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/sensor-temperature-p1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-temperature-p1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-temperature-p1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 680,
+          "bytes": 23092,
+          "quality": 80,
+          "alt": "Wall-mounted temperature sensor",
+          "photographer": "pchernik",
+          "photographerUrl": "https://www.flickr.com/photos/22848630@N08",
+          "sourceUrl": "https://www.flickr.com/photos/22848630@N08/4100175338",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABQAwCdASoYABAALrV2u12jqampiYC0S0gABi/92Vwp5zeJAAD7k3dA/fX+syCWK8d2llndyMGresQAAAA="
+        },
+        {
+          "file": "/images/sensor-temperature-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-temperature-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-temperature-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/sensor-temperature-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1239,
+          "bytes": 213342,
+          "quality": 80,
+          "alt": "Wireless and wearable aptamer-FET sensing system for on-body sweat analysis",
+          "photographer": "Authors of the study: Bo Wang https://orcid.org/0000-0002-3986-3415 Chuanzhen Zhao https://orcid.org/0000-0003-0162-1231 Zhaoqing Wang https://orcid.org/0000-0002-5548-3965 Kyung-Ae Yang https://orcid.org/0000-0001-5575-4107 Xuanbing Cheng https://orcid.org/0000-0001-7682-0759 Wenfei Liu https://orcid.org/0000-0003-1338-7905 Wenzhuo Yu https://orcid.org/0000-0002-1904-9088 Shuyu Lin https://orcid.org/0000-0002-5248-6124 Yichao Zhao https://orcid.org/0000-0002-2884-8105 Kevin M. Cheung https://orcid.org/0000-0003-1586-0364 Haisong Lin https://orcid.org/0000-0002-5684-6385 Hannaneh Hojaiji https://orcid.org/0000-0002-1963-5458 Paul S. Weiss https://orcid.org/0000-0001-5527-6248 Milan N. Stojanović https://orcid.org/0000-0001-6340-0982 A. Janet Tomiyama https://orcid.org/0000-0002-2152-5813 Anne M. Andrews https://orcid.org/0000-0002-1961-4833 and Sam Emaminejad",
+          "photographerUrl": "https://orcid.org/0000-0002-3986-3415",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=122561733",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAwCdASoYAA8APu1kqU4ppaOiMAgBMB2JY0wAV5kV4hqBoAD+70nNadYxD46ALJPVjO6qhWyw5OgYHXOTv7vLd8rVMZRYodtAoLrQAAA="
+        },
+        {
+          "file": "/images/sensor-temperature-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-temperature-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-temperature-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 102970,
+          "quality": 80,
+          "alt": "Fennel plant, temperature controlled farm",
+          "photographer": "U.S. Department of Agriculture",
+          "photographerUrl": "https://www.rawpixel.com/image/8731859/photo-image-public-domain-green",
+          "sourceUrl": "https://www.rawpixel.com/image/8731859/photo-image-public-domain-green",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JZgCsAAL9pIlbFJAA/YBxZt3/jvTNYM1Oma4pT9fc+MdKmaV+S61m/X7t37VtAHO6gGxUYQLkMw1KMweyJMZwAAA="
+        },
+        {
+          "file": "/images/sensor-temperature-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-temperature-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-temperature-3.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 768,
+          "bytes": 115394,
+          "quality": 80,
+          "alt": "Temperature control monitor",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/6042397/photo-image-public-domain-wall-free",
+          "sourceUrl": "https://www.rawpixel.com/image/6042397/photo-image-public-domain-wall-free",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQBACdASoYABIAPu1mqk+ppSOiMBgIATAdiWkAxrgRT3AHktdv+q4GySuwAP7e1Ryu55FgXLfxJC/nrJqyIUihMUE9nHSetbENwLq60M3MQWXMaHevyw4A"
+        }
+      ]
+    },
+    "sensor-pressure": {
+      "query": "industrial pressure gauge",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/sensor-pressure-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-pressure-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-pressure-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/sensor-pressure-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1774,
+          "bytes": 121916,
+          "quality": 80,
+          "alt": "Contact pressure gauge",
+          "photographer": "S.J. de Waard",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=10186187",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=10186187",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 2.5",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+          "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwBACdASoYABYAPu1srFEppaQiqAqpMB2JaACdMoRwABS2sad/eT9pYwXsfGz68gAA/hC/rbhqxkxYHgunhEFuwYyp/33ua1ebhR2PRkVnCoeU1MKJ+RYNBFl+p9pfWZlyTYD99GKrRSE4TNF+E7HHTRamBWaCkRVsSZgZqwAAAA=="
+        },
+        {
+          "file": "/images/sensor-pressure-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-pressure-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-pressure-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 681,
+          "bytes": 25058,
+          "quality": 80,
+          "alt": "industrial pressure gauge",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/5942678/free-public-domain-cc0-photo",
+          "sourceUrl": "https://www.rawpixel.com/image/5942678/free-public-domain-cc0-photo",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoYABAAPu1oqk6ppiQiMAgBMB2JaQAAUEB9xPcTe+UAAAD+wHdP0+IyVvqKDLcNFTqRJX7CuOrVDeBkNrxNlkfewMZuK7PXd5NdOhrNNumeAAAA"
+        },
+        {
+          "file": "/images/sensor-pressure-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-pressure-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-pressure-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/sensor-pressure-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1028,
+          "bytes": 242150,
+          "quality": 80,
+          "alt": "Milton Industries Illinois USA 506 12 single-head air chuck tire inflator gauge serial J787833",
+          "photographer": "R. Henrik Nilsson",
+          "photographerUrl": "https://commons.wikimedia.org/wiki/User:R._Henrik_Nilsson",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=181845705",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwBACdASoYAA0APu1iqU2ppaQiMAgBMB2JZgCdMoR3ABobqlNkU2tJB4AA/n/53jJjZpIy0rgGx9EldCOSHfBXPMXLbZvyqh7g6qAtB5wmAAAA"
+        }
+      ]
+    },
+    "sensor-gasleak": {
+      "query": "(hand-picked device photos)",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/sensor-gasleak-p1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-gasleak-p1-640.webp"
+            },
+            {
+              "w": 1023,
+              "file": "/images/sensor-gasleak-p1.webp"
+            }
+          ],
+          "width": 1023,
+          "height": 681,
+          "bytes": 27626,
+          "quality": 80,
+          "alt": "Wall-mounted gas / CO alarm being tested",
+          "photographer": "CORGI HomePlan",
+          "photographerUrl": "https://www.flickr.com/photos/151653494@N04",
+          "sourceUrl": "https://www.flickr.com/photos/151653494@N04/32459488034",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JYgCdABqpHq4YbhoAAMdCu8mmpCuxBueVFXwE0Cz6EW+4A9MsFxvh00YsN+gQAAA="
+        },
+        {
+          "file": "/images/sensor-gasleak-p2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-gasleak-p2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-gasleak-p2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 768,
+          "bytes": 158350,
+          "quality": 80,
+          "alt": "First Alert Carbon Monoxide Alarm",
+          "photographer": "Tony Webster",
+          "photographerUrl": "https://www.flickr.com/photos/87296837@N00",
+          "sourceUrl": "https://www.flickr.com/photos/87296837@N00/54558205036",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwBACdASoYABIAPu1kpU2ppaMiMBgMATAdiWcAvsLz9CbacECBciehkZP+wPu76AAA/qxJIN12D9AuBGkX3OTGtQe4jz5uSdEQz1HhA8VNehsNfQaMBmdtIEzhctxtBlZExtuPAAA="
+        },
+        {
+          "file": "/images/sensor-gasleak-p3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-gasleak-p3-640.webp"
+            },
+            {
+              "w": 1023,
+              "file": "/images/sensor-gasleak-p3.webp"
+            }
+          ],
+          "width": 1023,
+          "height": 681,
+          "bytes": 31386,
+          "quality": 80,
+          "alt": "Carbon monoxide alarm",
+          "photographer": "CORGI HomePlan",
+          "photographerUrl": "https://www.flickr.com/photos/151653494@N04",
+          "sourceUrl": "https://www.flickr.com/photos/151653494@N04/32459488844",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYABAAPu1kqU2ppaQiMAgBMB2JQBbZAeEkZVDote28pgAA+5GYz+bxupw/1f3sC4qbhGrwnHug8IBD6MyNmRLjY9qKQe+LWB96IAAA"
+        },
+        {
+          "file": "/images/sensor-gasleak-render.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-gasleak-render-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-gasleak-render-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/sensor-gasleak-render.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1202,
+          "bytes": 12570,
+          "quality": 82,
+          "alt": "Sensora GL100 gas leak detector (3D render)",
+          "photographer": "Sensora Technologies",
+          "photographerUrl": null,
+          "sourceUrl": null,
+          "source": "In-house 3D render",
+          "licence": "Own work",
+          "licenceUrl": null,
+          "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABQAwCdASoYAA8APu1oqk6ppiQiMAgBMB2JaQDImCHfveVWAAD+83QFr9ZpOnNVh6/tEn3Gb3SttoKAAAA="
+        }
+      ]
+    },
+    "sensor-parking": {
+      "query": "(hand-picked device photos)",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/sensor-parking-p1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-parking-p1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-parking-p1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/sensor-parking-p1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1080,
+          "bytes": 178558,
+          "quality": 80,
+          "alt": "Car park with ceiling bay-occupancy indicator lights",
+          "photographer": "ProjectManhattan",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?title=User:ProjectManhattan&action=edit&redlink=1",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=29756988",
+          "source": "Openverse · wikimedia",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA0APu1orU6ppiSiMAgBMB2JZwDG9B6FT0L3DwYh3IgAAP7X22E6ZbYvv0WFsswOUL/tgmpbcHMfUcACbkivdPDIy8YbbVtYpjke4LGBgAAA"
+        },
+        {
+          "file": "/images/sensor-parking-p2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-parking-p2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-parking-p2-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/sensor-parking-p2.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1440,
+          "bytes": 204416,
+          "quality": 80,
+          "alt": "Parking Sensors at Gunwharf Quays - 52999809735",
+          "photographer": "Tim Sheerman-Chase",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=133556890",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=133556890",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoYABIAPu1qr1CppaQiqAqpMB2JZwDHMApn+JGA6KYAAPoiIs6ocI88nkGk8ONvomMMzhP75l3q1+PQPwo5UM4PZE+aOhPcYsyUhEtqaKosCFORLcRAAAAA"
+        },
+        {
+          "file": "/images/sensor-parking-p3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-parking-p3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-parking-p3.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 678,
+          "bytes": 17660,
+          "quality": 80,
+          "alt": "Broken Cosmopolitan parking sensor. I predict many, many more.",
+          "photographer": "gsloan",
+          "photographerUrl": "https://www.flickr.com/photos/11523570@N03",
+          "sourceUrl": "https://www.flickr.com/photos/11523570@N03/5600004462",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAgCdASoYABAAPu1kqU2tJaOvMAgB4B2JZwAAhSoAAP7r6oU1Z9sW1d8gAfptxQAAAA=="
+        }
+      ]
+    },
+    "sensor-motion": {
+      "query": "(hand-picked device photos)",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/sensor-motion-p1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-motion-p1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-motion-p1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 681,
+          "bytes": 12630,
+          "quality": 80,
+          "alt": "PIR motion sensor modules",
+          "photographer": "ladyada",
+          "photographerUrl": "https://www.flickr.com/photos/28721989@N00",
+          "sourceUrl": "https://www.flickr.com/photos/28721989@N00/4769630988",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAwCdASoYABAAPu1Ct1apoqakGAEwHYlnAABc7BM8Ksm5c6UQAAD+6nOcclvcs4FF+SMVy4LfvGxywAA="
+        },
+        {
+          "file": "/images/sensor-motion-p2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-motion-p2-640.webp"
+            },
+            {
+              "w": 768,
+              "file": "/images/sensor-motion-p2.webp"
+            }
+          ],
+          "width": 768,
+          "height": 1024,
+          "bytes": 224704,
+          "quality": 80,
+          "alt": "PIR Motion Sensor",
+          "photographer": "Kai Hendry",
+          "photographerUrl": "https://www.flickr.com/photos/16105436@N00",
+          "sourceUrl": "https://www.flickr.com/photos/16105436@N00/13282049943",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADQBQCdASoYACAAPu1mq08ppaOiKA1RMB2JQBYj7X1shMewp4rovx0kZmcikTM4/eS3ZFOtW0EAAP5elhl8AYFFc3Gi+ga84Yp6q8RGR/mY6y+/3i5FNZXun25W6OuNXiAPWXf7pU6M0uTFBZKO/YodYuw4fXrIVSg4eeq+Show8wAAAAA="
+        },
+        {
+          "file": "/images/sensor-motion-render.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-motion-render-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-motion-render-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/sensor-motion-render.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1202,
+          "bytes": 9992,
+          "quality": 82,
+          "alt": "Sensora MS100 PIR motion sensor (3D render)",
+          "photographer": "Sensora Technologies",
+          "photographerUrl": null,
+          "sourceUrl": null,
+          "source": "In-house 3D render",
+          "licence": "Own work",
+          "licenceUrl": null,
+          "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAgCdASoYAA8APu1iqk4ppaQiMAgBMB2JaQDImDKtAAD+8IGdxBLb/mxQ34YjSAIHQAAA"
+        }
+      ]
+    },
+    "industry-restaurant": {
+      "query": "restaurant kitchen",
+      "chosen": 2,
+      "options": [
+        {
+          "file": "/images/industry-restaurant-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-restaurant-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-restaurant-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 60208,
+          "quality": 80,
+          "alt": "Restaurant kitchen",
+          "photographer": "usbotschaftberlin",
+          "photographerUrl": "https://www.rawpixel.com/image/8734428/restaurant-kitchen",
+          "sourceUrl": "https://www.rawpixel.com/image/8734428/restaurant-kitchen",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JZgCw7B6FtoFdK8cmJAAA/iHZaaL5jnZT+Hc/L/BB01o1zRp2mnqIZbN2c5PVqIt0Hav2FLeS2DZQ++WaiF0iLRpu4dK0IgA="
+        },
+        {
+          "file": "/images/industry-restaurant-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-restaurant-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-restaurant-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 38130,
+          "quality": 80,
+          "alt": "Restaurant kitchen",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/6037219/restaurant-kitchen-free-public-domain-cc0-photo",
+          "sourceUrl": "https://www.rawpixel.com/image/6037219/restaurant-kitchen-free-public-domain-cc0-photo",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABAAPu1iqk2ppaQiMAgBMB2JQBdgAoZ+jb1u0R2k92YvAAD+nrwSaHCCifXp4mXnIXwjAtz0E237h/SKm1FvThfiCDhNPSmQrYhTIWRFWwXkkcQeBt5QN4AAAA=="
+        },
+        {
+          "file": "/images/industry-restaurant-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-restaurant-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-restaurant-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/industry-restaurant-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1080,
+          "bytes": 210390,
+          "quality": 80,
+          "alt": "Restaurant Kitchen Set - Part 1",
+          "photographer": "soidev",
+          "photographerUrl": "https://sketchfab.com/soidev",
+          "sourceUrl": "https://sketchfab.com/3d-models/129dd2f84879477ea261b422d21491f4",
+          "source": "Openverse · sketchfab",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYAA4APu1orU2ppqSiMAgBMB2JZwBTAAeiYN+Lvz9gTa6kAP7xDclZJCj4RiXqSfhL8KLkpEnv/MBlT3I/qpkInakSqU0atPKE70eAAAA="
+        }
+      ]
+    },
+    "industry-hotel": {
+      "query": "hotel lobby",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/industry-hotel-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-hotel-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-hotel-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/industry-hotel-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1272,
+          "bytes": 285708,
+          "quality": 75,
+          "alt": "Bella Sky Hotel - lobby",
+          "photographer": "cjreddaway",
+          "photographerUrl": "https://www.flickr.com/people/61614216@N02",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=25728909",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JQAAEtV+IlvjgAP5V7IKR7YSdQzfnyqRMBMh/3rIc/Xl1Ny+2vfmPh5gGR1tj0JLtoqiAAAA="
+        },
+        {
+          "file": "/images/industry-hotel-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-hotel-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-hotel-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 69588,
+          "quality": 80,
+          "alt": "Hotel Reception",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/5969742/hotel-reception",
+          "sourceUrl": "https://www.rawpixel.com/image/5969742/hotel-reception",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQCdAB6MIit5SCD3TTHKAAD3IYtT4ba6Ql0LaXSbfUWQ1B+/1EmoaA8fzHF+RqjJMzF036jlrx4nq7gAAA=="
+        }
+      ]
+    },
+    "industry-hospital": {
+      "query": "hospital corridor",
+      "chosen": 2,
+      "options": [
+        {
+          "file": "/images/industry-hospital-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-hospital-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-hospital-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/industry-hospital-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1278,
+          "bytes": 140192,
+          "quality": 80,
+          "alt": "File:2013 09 25 Hawa Abdi Center C.jpg (10439358724).jpg",
+          "photographer": "AMISOM Public Information",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=41459366",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=41459366",
+          "source": "Openverse · wikimedia",
+          "licence": "CC0 1.0",
+          "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoYABAALrV2u12jqampiYC0SgCsAD5Od2TYpZfFYWEEHAAA/tcV1J0g8cUxUTM9dLzgcuZ7ebSbvQIBmh7PzjuPIPj24CuNEJxP9vChLwGmAAAA"
+        },
+        {
+          "file": "/images/industry-hospital-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-hospital-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-hospital-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 806,
+          "bytes": 31242,
+          "quality": 80,
+          "alt": "Corridor point - NäL hospital",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/6080407/corridor-point-nandaumll-hospital",
+          "sourceUrl": "https://www.rawpixel.com/image/6080407/corridor-point-nandaumll-hospital",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwBACdASoYABMAPu1urlKppiQiqAgBMB2JYgCsAFBZ5iHxcV62zdLIBSgegAD8WlJXyEsv+ibK67i1vvql36AnrtKlqW4/x0LeWBdlQmR6sj7b/OgO9v+Zc7DrMNs3q3zfr4TFYxBsL6ScEWENwAAA"
+        },
+        {
+          "file": "/images/industry-hospital-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-hospital-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-hospital-3.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 681,
+          "bytes": 36290,
+          "quality": 80,
+          "alt": "Waiting room hospital",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/6036448/photo-image-public-domain-room-free",
+          "sourceUrl": "https://www.rawpixel.com/image/6036448/photo-image-public-domain-room-free",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoYABAAPu1yrU+pp6QiMAgBMB2JYgCdMoACs/IRyTBjkhHIMADMbNSjRYB/2kn89Vgq2grlBLibsoHoMUWLP1um7LdVhdLuKlkhXYAA"
+        }
+      ]
+    },
+    "industry-coldstorage": {
+      "query": "refrigerated warehouse",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/industry-coldstorage-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-coldstorage-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-coldstorage-1-1024.webp"
+            },
+            {
+              "w": 1300,
+              "file": "/images/industry-coldstorage-1.webp"
+            }
+          ],
+          "width": 1300,
+          "height": 867,
+          "bytes": 172988,
+          "quality": 80,
+          "alt": "Refrigerated seed storage at the U.S",
+          "photographer": "U.S. Department of Agriculture",
+          "photographerUrl": "https://www.rawpixel.com/image/3306109/free-photo-image-warehouse-materials-bismarck",
+          "sourceUrl": "https://www.rawpixel.com/image/3306109/free-photo-image-warehouse-materials-bismarck",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYABAAPu1kq04ppaQiMAgBMB2JZQCw7BjPhrvs4Q9uRg22AAD9rYITvQvaH1PI2pxipuyUH5t29yV5hon0n+LYCP1qHoECJ8w0z87w+TuWUQAghHIi/flKDh4ANlsYAAA="
+        },
+        {
+          "file": "/images/industry-coldstorage-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-coldstorage-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-coldstorage-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 79674,
+          "quality": 80,
+          "alt": "warehouse shelves",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/5941096/free-public-domain-cc0-photo",
+          "sourceUrl": "https://www.rawpixel.com/image/5941096/free-public-domain-cc0-photo",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoYABAAPu1kqU4ppaOiMAgBMB2JZACdAB2WQNajmwbzYAD+vjR5peCkpqbAQyug3a9VjOZ/H/jWE3gb1fBjDiATXWTUltXs+m7l/NppAs/7Czba4j7t+IAA"
+        },
+        {
+          "file": "/images/industry-coldstorage-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-coldstorage-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-coldstorage-3.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 807,
+          "bytes": 90564,
+          "quality": 80,
+          "alt": "C & P Tel. Co",
+          "photographer": "libraryofcongress",
+          "photographerUrl": "https://www.rawpixel.com/image/7002893/tel-co",
+          "sourceUrl": "https://www.rawpixel.com/image/7002893/tel-co",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwBACdASoYABMAPu1mpk2ppaMiMBgMATAdiWkAACfZCxnijcH5z0A6LybDGApBuAAA/h3R2KtChQMbL32x9uCFO/vIeC9xjzpW7bbp9yfCJ5C5pZoAAA=="
+        }
+      ]
+    },
+    "industry-factory": {
+      "query": "factory production floor",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/industry-factory-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-factory-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-factory-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 549,
+          "bytes": 135422,
+          "quality": 80,
+          "alt": "factory production floor",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/5950797/free-public-domain-cc0-photo",
+          "sourceUrl": "https://www.rawpixel.com/image/5950797/free-public-domain-cc0-photo",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAA0APu1iqk2ppaQiMAgBMB2JQBOgAfPqXKDBBVvgAP4l4XCFC9pd03HYeMfx5SiDvfjCQaLWOpX8Z3wTMH6rH8D/Ik0AAAA="
+        },
+        {
+          "file": "/images/industry-factory-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-factory-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-factory-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 784,
+          "bytes": 72964,
+          "quality": 80,
+          "alt": "Factory floor (1928 ?) Gordon",
+          "photographer": "museumofnewzealand",
+          "photographerUrl": "https://www.rawpixel.com/image/9923165/factory-floor-1928-gordon-burt-and-gordon-burt-ltd",
+          "sourceUrl": "https://www.rawpixel.com/image/9923165/factory-floor-1928-gordon-burt-and-gordon-burt-ltd",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYABIAPtlcpE2oJaOiN/qoAQAbCWkAAGFPc1ZcAmEZTq36AAD+7160qidSiEdEZFSbM9oB2baO97duSoAgGdIdnjI0nV7wKY0Jgh4myDfHjAwAAAA="
+        },
+        {
+          "file": "/images/industry-factory-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-factory-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-factory-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/industry-factory-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1365,
+          "bytes": 303204,
+          "quality": 70,
+          "alt": "Alpha Factory-Sewing Floor 80-90",
+          "photographer": "Alan D Cirker",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=15520247",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=15520247",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQBACdASoYABEAPuFipk2opiOiMAwBEBwJZwDMWCIcupS8uk6noIlNgd4AAMme2kpo4fpDxOdDp7EZlLPctXRceK/olEk2c6sonhyBJgbd2LYHNAAAAA=="
+        }
+      ]
+    },
+    "industry-parking": {
+      "query": "parking lot cars aerial",
+      "chosen": 3,
+      "options": [
+        {
+          "file": "/images/industry-parking-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-parking-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-parking-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 682,
+          "bytes": 200930,
+          "quality": 80,
+          "alt": "Town aerial view",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/9677622/town-aerial-view",
+          "sourceUrl": "https://www.rawpixel.com/image/9677622/town-aerial-view",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYABAAPu1orU6ppiSiMAgBMB2JQBdgBDo2k8lf5cBmS55AgADeEeLVmHU9a/Dn0hXZsee5Ctsnm4a8OdScTltH4+dxYtFw2iObFjFv2JwBTOUvAJwAAA=="
+        },
+        {
+          "file": "/images/industry-parking-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-parking-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-parking-2-1024.webp"
+            },
+            {
+              "w": 1387,
+              "file": "/images/industry-parking-2.webp"
+            }
+          ],
+          "width": 1387,
+          "height": 924,
+          "bytes": 294038,
+          "quality": 75,
+          "alt": "Aerial view of an old water tower in Downtown Oviedo, Florida",
+          "photographer": "mdburnette",
+          "photographerUrl": "https://mburnette.com",
+          "sourceUrl": "https://wordpress.org/photos/photo/9876238a81/",
+          "source": "Openverse · wordpress",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoYABAAPu1kqU2ppaQiMAgBMB2JQBadBDvvDkK+KOLVFwAA998/tmP5gqoOebRKAeQuUulgF36UX0fWssfRgFYuWnqXislr4x0wQQIZcqMNl42sCzUbIcR6lmAAAA=="
+        },
+        {
+          "file": "/images/industry-parking-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/industry-parking-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/industry-parking-3-1024.webp"
+            },
+            {
+              "w": 1300,
+              "file": "/images/industry-parking-3.webp"
+            }
+          ],
+          "width": 1300,
+          "height": 865,
+          "bytes": 253628,
+          "quality": 80,
+          "alt": "Arctic Thunder Open House 2018Guests",
+          "photographer": "U.S. Air Force",
+          "photographerUrl": "https://www.rawpixel.com/image/4031892/photo-image-person-car",
+          "sourceUrl": "https://www.rawpixel.com/image/4031892/photo-image-person-car",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAwCdASoYABAAPu1iqk4ppaQiMAgBMB2JZQCsAB5K9zZwtIDb/c5AAPtYLN2IPEowUTkQY8DycGCFMCj3l91r5lkOxiOxiJpZkzggAAA="
+        }
+      ]
+    },
+    "step-install": {
+      "query": "technician at work",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/step-install-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/step-install-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/step-install-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/step-install-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1275,
+          "bytes": 128822,
+          "quality": 80,
+          "alt": "Technician with laptop working on server rack at NERSC",
+          "photographer": "Derrick Coetzee from Berkeley, CA, USA",
+          "photographerUrl": "https://www.flickr.com/people/29507259@N02",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=17445570",
+          "source": "Openverse · wikimedia",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYABAAPu1kqU2ppaOiMAgBMB2JQBdgBHn7BH+/F2lTw2b0RoAA/k5TADaFFfaHgad6qP1GpCB8W4t2enFrDalplUMACkvfkbInYd9uTuHnb/kcmbqrdlAAAAA="
+        },
+        {
+          "file": "/images/step-install-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/step-install-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/step-install-2-1024.webp"
+            },
+            {
+              "w": 1300,
+              "file": "/images/step-install-2.webp"
+            }
+          ],
+          "width": 1300,
+          "height": 867,
+          "bytes": 89314,
+          "quality": 80,
+          "alt": "ATLANTIC OCEAN (Dec. 4, 2019)",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/3393609/free-photo-image-technician-career-cc0",
+          "sourceUrl": "https://www.rawpixel.com/image/3393609/free-photo-image-technician-career-cc0",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYABAAPu1kq04ppaQiMAgBMB2JQBOgAqmuU/pH9fy3uTKAAP49JWBZxrpU7NvloTo7OrYQGb4ZA/vw8R++NAwWDDc3aUCa1BZpxPN1NUqXsPm3I4IAAA=="
+        }
+      ]
+    },
+    "step-monitor": {
+      "query": "control room monitoring screens",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/step-monitor-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/step-monitor-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/step-monitor-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 681,
+          "bytes": 105090,
+          "quality": 80,
+          "alt": "Little League Softball World Series",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/9658061/image-person-woman-public-domain",
+          "sourceUrl": "https://www.rawpixel.com/image/9658061/image-person-woman-public-domain",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwBACdASoYABAAPu1mq04ppaQiMAgBMB2JQBdgA9IwS+3Xjl3wKasqK8AA/vK0iNh5y0hvPn286AUylT5mlkvEAahm4xiEJfmAf2RxVwhrcAAA"
+        },
+        {
+          "file": "/images/step-monitor-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/step-monitor-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/step-monitor-2-1024.webp"
+            },
+            {
+              "w": 1300,
+              "file": "/images/step-monitor-2.webp"
+            }
+          ],
+          "width": 1300,
+          "height": 1040,
+          "bytes": 162070,
+          "quality": 80,
+          "alt": "Control room at the Niagara",
+          "photographer": "U.S. Department of Energy",
+          "photographerUrl": "https://www.rawpixel.com/image/3322293/free-photo-image-station-aec-cc0",
+          "sourceUrl": "https://www.rawpixel.com/image/3322293/free-photo-image-station-aec-cc0",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwBACdASoYABMAPu1orU2ppqSiMAgBMB2JaQAAW9FYzF09npPcvLayvbcAAAD+3/QdaCYX63VxJV11mVFFo/ExzDIpOgFw/WoDaY2O5f5r3nT7AAA="
+        },
+        {
+          "file": "/images/step-monitor-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/step-monitor-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/step-monitor-3.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 692,
+          "bytes": 30634,
+          "quality": 80,
+          "alt": "Control Room Coal Cleaning Plant",
+          "photographer": "U.S. National Archives",
+          "photographerUrl": "https://www.rawpixel.com/image/8769749/photo-image-plant-vintage-person",
+          "sourceUrl": "https://www.rawpixel.com/image/8769749/photo-image-plant-vintage-person",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JZQCdABSt2ejEHmL70AD+6UJf63gBEdlBUU1cQS8xWxVzLibxX5LRv9E44uASMIC0yZUS7wnOwnongAA="
+        }
+      ]
+    },
+    "dealer": {
+      "query": "electronics shop",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/dealer-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 705,
+          "bytes": 118838,
+          "quality": 80,
+          "alt": "Shoreditch, Londres, Royaume-Uni",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/3337242/free-photo-image-interior-apparel-bookcase",
+          "sourceUrl": "https://www.rawpixel.com/image/3337242/free-photo-image-interior-apparel-bookcase",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwBACdASoYABEAPu1qrVEppaQiqAqpMB2JZQCdMy/BQ8Q+kjI2Mwe1Q6N84AD+uflRfC3NH+ozoQJS3dACaUAp5nk0+fR4yz81RzkTrYfP38wHowWFNHpEL9HgCq7LXJhLmkntBO6XXbvhZgA="
+        },
+        {
+          "file": "/images/dealer-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 20230,
+          "quality": 80,
+          "alt": "Person Typing on Keyboard",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/5970066/person-typing-keyboard",
+          "sourceUrl": "https://www.rawpixel.com/image/5970066/person-typing-keyboard",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYABAAPu1kq04ppaQiMAgBMB2JQBOgBDd5q7NaoW4HRkhCwAD+7UOQGzOyI1T317IhQm4pnEivmnlZSB2geUlx0msJfMlca1pIUjlPQAZhvcT3KEbxwAAA"
+        },
+        {
+          "file": "/images/dealer-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-3.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 678,
+          "bytes": 39010,
+          "quality": 80,
+          "alt": "Best Buy store London, England",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/6111313/best-buy-store-london-england-june-2014",
+          "sourceUrl": "https://www.rawpixel.com/image/6111313/best-buy-store-london-england-june-2014",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYABAAPu1mqk2ppaQiMAgBMB2JagCdL1AA+PK+rnddIZvmUADoSlqeCfysD6iBp6h4+64ouiDcwk3YGJKe/3JLt/lx4ipohFco7ReNTs0RG0wTQAA="
+        }
+      ]
+    },
+    "sensor-door": {
+      "query": "(hand-picked device photos)",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/sensor-door-p1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-door-p1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-door-p1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 575,
+          "bytes": 22932,
+          "quality": 80,
+          "alt": "Door sensors mounted on a door frame",
+          "photographer": "Solarbotics",
+          "photographerUrl": "https://www.flickr.com/photos/46265243@N00",
+          "sourceUrl": "https://www.flickr.com/photos/46265243@N00/6015304446",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYAA0APu1qrU8ppiQiMAgBMB2JZwDM0CHf5GN6ajhPnWQAAP5S/GnW+2C+boxwAafrh8yLcLIBv2NAI4l3yJvEjHYhF/G5Fcgs+iSZEgA="
+        },
+        {
+          "file": "/images/sensor-door-p2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-door-p2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-door-p2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 575,
+          "bytes": 23718,
+          "quality": 80,
+          "alt": "4-IMG_7685 - Front door sensors",
+          "photographer": "Solarbotics",
+          "photographerUrl": "https://www.flickr.com/photos/46265243@N00",
+          "sourceUrl": "https://www.flickr.com/photos/46265243@N00/6015302790",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAA0APu1krU6ppaSiMAgBMB2JZwAAPZVGUK/csSFnQADifi9VSQ9s8Tty0D0HjtCVmKC2naa8TkUJksji7p32GKRALEKC/YFQAA=="
+        },
+        {
+          "file": "/images/sensor-door-p3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-door-p3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-door-p3.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 575,
+          "bytes": 32968,
+          "quality": 80,
+          "alt": "2-IMG_7689 - Door Magnets for Sensors",
+          "photographer": "Solarbotics",
+          "photographerUrl": "https://www.flickr.com/photos/46265243@N00",
+          "sourceUrl": "https://www.flickr.com/photos/46265243@N00/6014755799",
+          "source": "Openverse · flickr",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAA0APu1qrU8ppiQiMAgBMB2JZwAAKK2JEj28NNoAAP3tEnV3Xsdfd0CTJmfAI9YkKBRcjrB+8aUSuLRH8FJf064DJexVAAA="
+        },
+        {
+          "file": "/images/sensor-door-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-door-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-door-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/sensor-door-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1281,
+          "bytes": 245018,
+          "quality": 80,
+          "alt": "Ukraine on 6 December 2024, The True, Foremost, Most Effective, Most Reliable Guarantor of Our Security Is the Armed Forces of Ukraine – Speech by the President on Ukraine’s Armed Forces Day. (54187430508)",
+          "photographer": "President Of Ukraine from Україна",
+          "photographerUrl": "https://www.flickr.com/people/165930373@N06",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=156367160",
+          "source": "Openverse · wikimedia",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYABAAPu1qrU8ppiQiMAgBMB2JZwAAUrlg+owtCtLs0wAA/NQMyeX1E4Z4rRcygnEGPVNWwZmajbw1cuWY3FYX55mLaNgIQAA="
+        },
+        {
+          "file": "/images/sensor-door-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/sensor-door-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/sensor-door-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 699,
+          "bytes": 10336,
+          "quality": 80,
+          "alt": "Free locked door image",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/5919848/photo-image-public-domain-room-interior",
+          "sourceUrl": "https://www.rawpixel.com/image/5919848/photo-image-public-domain-room-interior",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoYABAAPu1oqk6ppiQiMAgBMB2JaQAAXFs637OeSMAA/ousXQI0IKmVkaUAvQz+vU3ZQiUr9ghWW0b8TgQAAA=="
+        }
+      ]
+    },
+    "family-level": {
+      "query": "industrial storage tanks",
+      "chosen": 2,
+      "options": [
+        {
+          "file": "/images/family-level-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-level-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-level-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-level-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1080,
+          "bytes": 202082,
+          "quality": 80,
+          "alt": "Large Industrial Storage Tanks",
+          "photographer": "Duane's Mind",
+          "photographerUrl": "https://sketchfab.com/duanesmind",
+          "sourceUrl": "https://sketchfab.com/3d-models/bd3ac97071104b64bc388a155b64f79e",
+          "source": "Openverse · sketchfab",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYAA4APu1orU6ppiSiMAgBMB2JZwC7ABSqH89sgbKObyaAAP7o8N4SKQmCCVvbmu7JBOVOwAKWKvjXRTZuxkoOqg/VAAAA"
+        },
+        {
+          "file": "/images/family-level-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-level-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-level-2-1024.webp"
+            },
+            {
+              "w": 1300,
+              "file": "/images/family-level-2.webp"
+            }
+          ],
+          "width": 1300,
+          "height": 369,
+          "bytes": 97738,
+          "quality": 80,
+          "alt": "This is the U.S. Department",
+          "photographer": "U.S. Department of Agriculture",
+          "photographerUrl": "https://www.rawpixel.com/image/3306195/free-photo-image-cc0-creative-commons",
+          "sourceUrl": "https://www.rawpixel.com/image/3306195/free-photo-image-cc0-creative-commons",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASoYAAcAPu1krU2ppaSiMAgBMB2JZwAAUp0nVQqsxVf7QADNQqebCBgHAc/O6gqcXafiuKPfddzMSYHVKfWMABoAAAA="
+        },
+        {
+          "file": "/images/family-level-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-level-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-level-3-1024.webp"
+            },
+            {
+              "w": 1300,
+              "file": "/images/family-level-3.webp"
+            }
+          ],
+          "width": 1300,
+          "height": 867,
+          "bytes": 155028,
+          "quality": 80,
+          "alt": "Norwood Farms owners and producers",
+          "photographer": "U.S. Department of Agriculture",
+          "photographerUrl": "https://www.rawpixel.com/image/3259398/free-photo-image-water-storage-tank-brewery",
+          "sourceUrl": "https://www.rawpixel.com/image/3259398/free-photo-image-water-storage-tank-brewery",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYABAAPu1kqk2ppaQiMAgBMB2JYwABGBWs+mwiLM+BdOQA/v1yc4eBi01291LBBej8uMPgcWzsho1QSB+6XIhUCfJ36QiCdI9GQj0+ePt0hlmJkAA="
+        }
+      ]
+    },
+    "family-car-sensors": {
+      "query": "car engine sensor",
+      "chosen": 3,
+      "options": [
+        {
+          "file": "/images/family-car-sensors-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-car-sensors-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-car-sensors-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-car-sensors-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1440,
+          "bytes": 261454,
+          "quality": 75,
+          "alt": "Mitsubishi Lancer Evolution IV RS (6823268087)",
+          "photographer": "Michael Gil from Calgary, AB, Canada",
+          "photographerUrl": "https://www.flickr.com/people/13907834@N00",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=37165008",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwBACdASoYABIAPu1gp06ppSMiMBgMATAdiWUAygAQyqnKmy+w5GJDzPnCgAD+buhGH/pvFSpuovVru1l4TymP8XTAhKlOMlDtaOeea/xyo3fUr1dykiDQJuK70a2exjAAAA=="
+        },
+        {
+          "file": "/images/family-car-sensors-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-car-sensors-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-car-sensors-2-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-car-sensors-2.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1316,
+          "bytes": 215078,
+          "quality": 80,
+          "alt": "LSST Lens Cap Off (slac-2022 0927 LSST Lens Cap Off Orrell-1)",
+          "photographer": "Jacqueline Ramseyer Orrell/SLAC National Accelerator Laboratory",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=131599178",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=131599178",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYABAALrV2u12jqampiYC0SzgABbn5F0nvT78/GzQAAP701OLiUNo0GOvNQdbBYmgy0LRqocQQn4oFYlb6TZ9TMpddiyhQAAA="
+        },
+        {
+          "file": "/images/family-car-sensors-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-car-sensors-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-car-sensors-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-car-sensors-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1280,
+          "bytes": 248528,
+          "quality": 75,
+          "alt": "2006 Ford BF Falcon GT Sedan (29830756100)",
+          "photographer": "Sicnag",
+          "photographerUrl": "https://www.flickr.com/people/42220226@N07",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=64094650",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoADQoRzHx8DFDy1awAA/ul79QqyVs++enPUA7e0VnnYBBg7QZ9VyCJLsVl7IunbWxdU8u2a426o7hpm30qaO7AlXHdEYKr8m3V2dn6Q1jSqRANuwQAAAA=="
+        }
+      ]
+    },
+    "family-bike-sensors": {
+      "query": "motorcycle engine closeup",
+      "chosen": 2,
+      "options": [
+        {
+          "file": "/images/family-bike-sensors-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-bike-sensors-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-bike-sensors-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 623,
+          "bytes": 56390,
+          "quality": 80,
+          "alt": "Closeup Suzuki Desperado 400 motorcycle",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/6111310/photo-image-light-public-domain-black",
+          "sourceUrl": "https://www.rawpixel.com/image/6111310/photo-image-light-public-domain-black",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA8APu1krU2ppaSiMAgBMB2JaQAAW1jv7oGVfIq86rigAP7zcmSDPkWwB8pPRNI4nmTMy+RG9H7eQl9mO+Z/whn7M2/UhnCmjmOKIfxYGC/HOF4I/ZjgAAA="
+        },
+        {
+          "file": "/images/family-bike-sensors-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-bike-sensors-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-bike-sensors-2-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-bike-sensors-2.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1440,
+          "bytes": 170654,
+          "quality": 80,
+          "alt": "Imme R100 engine",
+          "photographer": "Craig Howell from San Carlos, CA, USA",
+          "photographerUrl": "https://www.flickr.com/people/78317199@N00",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=22863607",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JYwCzgAo9im5U+YGj7B+wTAkONv/3OaKwAOHjHtnyOl4PRNybVaAbjKDC6f8iA3cWLVKQtnHSXHZ+SYQX/wFU179jk++G0lkXxC6nuQUkhd4zLQWEGY0O4HQF06t3Wpc/EQdeSUtOMAAA"
+        },
+        {
+          "file": "/images/family-bike-sensors-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-bike-sensors-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-bike-sensors-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-bike-sensors-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1310,
+          "bytes": 127488,
+          "quality": 80,
+          "alt": "Wetbike (The Spy Who Loved Me) right National Motor Museum, Beaulieu",
+          "photographer": "Karen Roe from Bury St Edmunds, Suffolk, UK",
+          "photographerUrl": "https://www.flickr.com/people/28752865@N08",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=32824791",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYABAAPu1yrU+pp6QiMAgBMB2JZQC/OCBvvvNCnbxmeaJ93ukAAP5xr1Tlf7pfY3RK6IlM2aulVMUo11zEEcQmVgWhv6sAYDitvemMVoWhBRc0SWu9AcRa4AA="
+        }
+      ]
+    },
+    "family-food-industry": {
+      "query": "beverage production line",
+      "chosen": 3,
+      "options": [
+        {
+          "file": "/images/family-food-industry-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-food-industry-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-food-industry-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-food-industry-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1280,
+          "bytes": 80838,
+          "quality": 80,
+          "alt": "Cappy Juice Beverage Processing Line",
+          "photographer": "Biso",
+          "photographerUrl": "https://commons.wikimedia.org/wiki/User:Biso",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=147772548",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYABAAPu1mq04ppaQiMAgBMB2JZgCdABf0edNgn1yNMFsgAPigYyT2Ph5VO488QT2S2barJCIq6ZjNMv8SFXazNFji+oqaMIY0dqW1vbBWrj77tw977piAAAA="
+        },
+        {
+          "file": "/images/family-food-industry-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-food-industry-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-food-industry-2-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-food-industry-2.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1240,
+          "bytes": 130764,
+          "quality": 80,
+          "alt": "Deseret Dairy products, LDS Church welfare program - 2026",
+          "photographer": "Beneathtimp",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?title=User:Beneathtimp&action=edit&redlink=1",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=188838892",
+          "source": "Openverse · wikimedia",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA8APu1iqk2ppaQiMAgBMB2JZAC7ACK57PdxI3CSDyfwAP6uxZE/qvm94THtxsEi+iP4JsaMQAlHI1Ds1ZjK1+o9Ja1UIHuaFkhA/xI2AAAA"
+        },
+        {
+          "file": "/images/family-food-industry-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-food-industry-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-food-industry-3-1024.webp"
+            },
+            {
+              "w": 1300,
+              "file": "/images/family-food-industry-3.webp"
+            }
+          ],
+          "width": 1300,
+          "height": 975,
+          "bytes": 113684,
+          "quality": 80,
+          "alt": "Agriculture Secretary Sonny Perdue visits",
+          "photographer": "U.S. Department of Agriculture",
+          "photographerUrl": "https://www.rawpixel.com/image/3307033/free-photo-image-assembly-line-carton-cc0",
+          "sourceUrl": "https://www.rawpixel.com/image/3307033/free-photo-image-assembly-line-carton-cc0",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQBACdASoYABIAPu1oq0+ppiOiMBgIATAdiWcAy2gMSk7m6ucM5VGcQ0fI1mL7IAD+dAfovFQALDKX0ThLrOo5K8avCx6jbGQo0csmbVadysDKMsA72NWdUTWT4YpxiGWzCxk1wAA="
+        }
+      ]
+    },
+    "family-laboratory": {
+      "query": "laboratory equipment",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/family-laboratory-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-laboratory-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-laboratory-1-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-laboratory-1.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1280,
+          "bytes": 100266,
+          "quality": 80,
+          "alt": "Прибори в химичната лаборатория. Chemical Laboratory Equipment",
+          "photographer": "Stoyko Sabotanov",
+          "photographerUrl": "https://commons.wikimedia.org/w/index.php?title=User:Stoyko_Sabotanov&action=edit&redlink=1",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=64386356",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBdgBDeCgjPCu/OUFBYAAP70I18iJa0wZJH28thyBRQ4qQ2I299HGKTD8zJzSHivGyHLEtQijStt2N7UwCAA"
+        },
+        {
+          "file": "/images/family-laboratory-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-laboratory-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-laboratory-2-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-laboratory-2.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1440,
+          "bytes": 185720,
+          "quality": 80,
+          "alt": "File:Vintage laboratory equipment, Chemical Faculty, Gdansk University of Technology.jpg",
+          "photographer": "LukaszKatlewa",
+          "photographerUrl": "https://commons.wikimedia.org/wiki/User:LukaszKatlewa",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=64482053",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "placeholder": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQBACdASoYABIAPu1srlCppiQiqAqpMB2JQBadAh9U4esFbpbCFonumVoGI149QAD6RQ9hwT0PgNbgrWPX+YY3v2djz+uzSXURu1ysHmx2D2x4muDxaxPLQXA9/11lDTJSIvARNJQAAA=="
+        },
+        {
+          "file": "/images/family-laboratory-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/family-laboratory-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/family-laboratory-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/family-laboratory-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1278,
+          "bytes": 42256,
+          "quality": 80,
+          "alt": "CSIRO ScienceImage 4229 Laboratory equipment",
+          "photographer": "David McClenaghan, CSIRO",
+          "photographerUrl": "https://en.wikipedia.org/wiki/Commonwealth_Scientific_and_Industrial_Research_Organisation",
+          "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=35481010",
+          "source": "Openverse · wikimedia",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoYABAAPu1krU6ppaSiMAgBMB2JZQC2yCHfwjPVEFecjnTQAP7wu3j+JqL3QCqOKEqJ5Df5LytEC0lyRvQ6QAAA"
+        }
+      ]
+    },
+    "dealer-store": {
+      "query": "electronics store interior",
+      "chosen": 3,
+      "options": [
+        {
+          "file": "/images/dealer-store-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-store-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-store-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 790,
+          "bytes": 78552,
+          "quality": 80,
+          "alt": "Parezzo interior (radio ...)",
+          "photographer": "libraryofcongress",
+          "photographerUrl": "https://www.rawpixel.com/image/6998779/parezzo-interior-radio",
+          "sourceUrl": "https://www.rawpixel.com/image/6998779/parezzo-interior-radio",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBQCdASoYABMAPu1krU+ppSQiMBgIATAdiWkAACnXD6De+Yt3k4SOio5vv4kZ4JtIAPyMf0CaXg2J/PZM2VHBnOc0DvRlbyx5cyemidRxf946v8jZkoAAAAA="
+        },
+        {
+          "file": "/images/dealer-store-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-store-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-store-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 31698,
+          "quality": 80,
+          "alt": "Vintage cameras pictures hanging window",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/3289922/free-photo-image-storefront-advertisement-alloy-wheel",
+          "sourceUrl": "https://www.rawpixel.com/image/3289922/free-photo-image-storefront-advertisement-alloy-wheel",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoYABAAPu1Ct1apoqakGAEwHYllAABbXF5n7hoFxmPqTAD+y5LfhFN3GGfBhU/qALRyezQ63Oj9793hk8hvJGd1cHB6PP4eivI6vCAA"
+        },
+        {
+          "file": "/images/dealer-store-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-store-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-store-3-1024.webp"
+            },
+            {
+              "w": 1920,
+              "file": "/images/dealer-store-3.webp"
+            }
+          ],
+          "width": 1920,
+          "height": 1440,
+          "bytes": 292932,
+          "quality": 70,
+          "alt": "A side stack display of orange woodworking clamps at a hardware store. Shelves of tools can be seen in the background.",
+          "photographer": "Jonathan Desrosiers",
+          "photographerUrl": "https://jonathandesrosiers.com",
+          "sourceUrl": "https://wordpress.org/photos/photo/5036751ddf/",
+          "source": "Openverse · wordpress",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQBACdASoYABIAPuFep02opSOiMAwBEBwJYwC7ABZY2e62HZ/vwndVbPSNcghFgAD+gloksIxyXFIkxU44DtavM/z6/4r7vO4k88aN1zEziIgscXg4/XFuosZlTzDN0RyT+A41D98qlyW97QEAAA=="
+        }
+      ]
+    },
+    "dealer-warehouse": {
+      "query": "warehouse boxes shelves",
+      "chosen": 3,
+      "options": [
+        {
+          "file": "/images/dealer-warehouse-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-warehouse-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-warehouse-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 810,
+          "bytes": 96294,
+          "quality": 80,
+          "alt": "C & P Tel. Co",
+          "photographer": "libraryofcongress",
+          "photographerUrl": "https://www.rawpixel.com/image/7002416/tel-co",
+          "sourceUrl": "https://www.rawpixel.com/image/7002416/tel-co",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQBACdASoYABMAPuVepk2pJSOiN/VYASAciWkAACda1gseIHbYSWldbds30R8QAADJIEpPs5wbo9jXsPOJZrDAEQ1fS/oARiyajuJ+B5mBi1A0JDl6lrNX/DUoAAAA"
+        },
+        {
+          "file": "/images/dealer-warehouse-2.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-warehouse-2-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-warehouse-2.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 683,
+          "bytes": 57592,
+          "quality": 80,
+          "alt": "Binders boxes shelves large archive",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/3298148/free-photo-image-warehouse-aisle-book",
+          "sourceUrl": "https://www.rawpixel.com/image/3298148/free-photo-image-warehouse-aisle-book",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwBACdASoYABAAPu1Ct1apoqakGAEwHYlnAAEXRUltnxR8Z9ehWiGhHAAA/s3trshJ9wSvMaePx9zfoQL7P8adHfMl9ESkmTX18b87KvBGGNbfQUAAAA=="
+        },
+        {
+          "file": "/images/dealer-warehouse-3.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-warehouse-3-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-warehouse-3-1024.webp"
+            },
+            {
+              "w": 1300,
+              "file": "/images/dealer-warehouse-3.webp"
+            }
+          ],
+          "width": 1300,
+          "height": 867,
+          "bytes": 260108,
+          "quality": 80,
+          "alt": "Food commodities continue to come",
+          "photographer": "U.S. Department of Agriculture",
+          "photographerUrl": "https://www.rawpixel.com/image/3306110/free-photo-image-warehouse-box",
+          "sourceUrl": "https://www.rawpixel.com/image/3306110/free-photo-image-warehouse-box",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYABAAPu1mqk4ppaOiMAgBMB2JYwC+SCDmWWrNASuGV2gQgAD928uDIOA/JD84zdGBlxRQkX3ZKw/kC62QgYXM5XDHOFgYYXUp/TKq/M6WMQkadBQdtPfUAAA="
+        }
+      ]
+    },
+    "dealer-training": {
+      "query": "office meeting",
+      "chosen": 1,
+      "options": [
+        {
+          "file": "/images/dealer-training-1.webp",
+          "srcset": [
+            {
+              "w": 640,
+              "file": "/images/dealer-training-1-640.webp"
+            },
+            {
+              "w": 1024,
+              "file": "/images/dealer-training-1.webp"
+            }
+          ],
+          "width": 1024,
+          "height": 681,
+          "bytes": 40074,
+          "quality": 80,
+          "alt": "Empty office meeting room",
+          "photographer": "Unknown creator",
+          "photographerUrl": "https://www.rawpixel.com/image/5914070/image-public-domain-business-room",
+          "sourceUrl": "https://www.rawpixel.com/image/5914070/image-public-domain-business-room",
+          "source": "Openverse · rawpixel",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYABAAPu1krU2ppaSiMAgBMB2JZwAAKw42jTS5MJVAAP7MxjJwrqks74jJIDtzFxox5QFV7c07wEngXuer6vyJ2zpNAJnSzAA="
+        }
+      ]
+    }
+  },
+  "source": "Openverse (https://openverse.org) — CC0 / Public Domain / CC BY; credit shown on /credits",
+  "generated": "2026-12-03T05:43:12.324Z"
+}

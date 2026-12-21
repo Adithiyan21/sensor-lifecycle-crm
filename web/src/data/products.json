@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Temperature Sensor TS200",
+    "code": "TS200",
+    "family": "Temperature",
+    "validityMonths": 12,
+    "requiresInstallation": true,
+    "price": 4500
+  },
+  {
+    "name": "Pressure Sensor PS300",
+    "code": "PS300",
+    "family": "Pressure",
+    "validityMonths": 12,
+    "requiresInstallation": true,
+    "price": 6000
+  },
+  {
+    "name": "Gas Leak Sensor GL100",
+    "code": "GL100",
+    "family": "Gas Leak",
+    "validityMonths": 12,
+    "requiresInstallation": true,
+    "price": 3500
+  },
+  {
+    "name": "Car Parking Sensor CS100",
+    "code": "CS100",
+    "family": "Car Parking",
+    "validityMonths": 24,
+    "requiresInstallation": true,
+    "price": 8000
+  },
+  {
+    "name": "Door Sensor DS100",
+    "code": "DS100",
+    "family": "Door",
+    "validityMonths": 24,
+    "requiresInstallation": true,
+    "price": 1500
+  },
+  {
+    "name": "Motion Sensor MS100",
+    "code": "MS100",
+    "family": "Motion",
+    "validityMonths": 24,
+    "requiresInstallation": true,
+    "price": 2500
+  }
+]

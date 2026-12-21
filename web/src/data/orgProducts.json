@@ -1,0 +1,207 @@
+[
+  {
+    "name": "Temperature Sensor TS200",
+    "code": "TS200",
+    "family": "Temperature"
+  },
+  {
+    "name": "Infrared Temperature Sensor TS300",
+    "code": "TS300",
+    "family": "Temperature"
+  },
+  {
+    "name": "Wireless Temperature Sensor TS400",
+    "code": "TS400",
+    "family": "Temperature"
+  },
+  {
+    "name": "High Temperature Sensor TS500",
+    "code": "TS500",
+    "family": "Temperature"
+  },
+  {
+    "name": "Pressure Sensor PS300",
+    "code": "PS300",
+    "family": "Pressure"
+  },
+  {
+    "name": "Hydraulic Pressure Sensor PS400",
+    "code": "PS400",
+    "family": "Pressure"
+  },
+  {
+    "name": "Differential Pressure Sensor PS500",
+    "code": "PS500",
+    "family": "Pressure"
+  },
+  {
+    "name": "High Pressure Sensor PS600",
+    "code": "PS600",
+    "family": "Pressure"
+  },
+  {
+    "name": "Gas Leak Sensor GL100",
+    "code": "GL100",
+    "family": "Gas Leak"
+  },
+  {
+    "name": "Methane Gas Sensor GL200",
+    "code": "GL200",
+    "family": "Gas Leak"
+  },
+  {
+    "name": "Carbon Monoxide Sensor GL300",
+    "code": "GL300",
+    "family": "Gas Leak"
+  },
+  {
+    "name": "Multi-Gas Detection Sensor GL400",
+    "code": "GL400",
+    "family": "Gas Leak"
+  },
+  {
+    "name": "Car Parking Sensor CS100",
+    "code": "CS100",
+    "family": "Car Parking"
+  },
+  {
+    "name": "Electromagnetic Parking Sensor CS200",
+    "code": "CS200",
+    "family": "Car Parking"
+  },
+  {
+    "name": "Wireless Parking Sensor CS300",
+    "code": "CS300",
+    "family": "Car Parking"
+  },
+  {
+    "name": "Smart Parking Detection Sensor CS400",
+    "code": "CS400",
+    "family": "Car Parking"
+  },
+  {
+    "name": "Door Sensor DS100",
+    "code": "DS100",
+    "family": "Door"
+  },
+  {
+    "name": "Wireless Door Sensor DS200",
+    "code": "DS200",
+    "family": "Door"
+  },
+  {
+    "name": "Industrial Door Sensor DS300",
+    "code": "DS300",
+    "family": "Door"
+  },
+  {
+    "name": "Motion Sensor MS100",
+    "code": "MS100",
+    "family": "Motion"
+  },
+  {
+    "name": "Microwave Motion Sensor MS200",
+    "code": "MS200",
+    "family": "Motion"
+  },
+  {
+    "name": "Dual Technology Motion Sensor MS300",
+    "code": "MS300",
+    "family": "Motion"
+  },
+  {
+    "name": "Float Level Sensor LS100",
+    "code": "LS100",
+    "family": "Level"
+  },
+  {
+    "name": "Ultrasonic Level Sensor LS200",
+    "code": "LS200",
+    "family": "Level"
+  },
+  {
+    "name": "Radar Level Sensor LS300",
+    "code": "LS300",
+    "family": "Level"
+  },
+  {
+    "name": "Oxygen Sensor AS100",
+    "code": "AS100",
+    "family": "Car Sensors"
+  },
+  {
+    "name": "ABS Wheel Speed Sensor AS200",
+    "code": "AS200",
+    "family": "Car Sensors"
+  },
+  {
+    "name": "Tyre Pressure Monitoring Sensor AS300",
+    "code": "AS300",
+    "family": "Car Sensors"
+  },
+  {
+    "name": "Mass Air Flow Sensor AS400",
+    "code": "AS400",
+    "family": "Car Sensors"
+  },
+  {
+    "name": "Throttle Position Sensor BS100",
+    "code": "BS100",
+    "family": "Bike Sensors"
+  },
+  {
+    "name": "Crankshaft Position Sensor BS200",
+    "code": "BS200",
+    "family": "Bike Sensors"
+  },
+  {
+    "name": "Fuel Level Sensor BS300",
+    "code": "BS300",
+    "family": "Bike Sensors"
+  },
+  {
+    "name": "Engine Temperature Sensor BS400",
+    "code": "BS400",
+    "family": "Bike Sensors"
+  },
+  {
+    "name": "Food Grade pH Sensor FS100",
+    "code": "FS100",
+    "family": "Food Industry"
+  },
+  {
+    "name": "CIP Conductivity Sensor FS200",
+    "code": "FS200",
+    "family": "Food Industry"
+  },
+  {
+    "name": "Inline Brix Sensor FS300",
+    "code": "FS300",
+    "family": "Food Industry"
+  },
+  {
+    "name": "Hygienic Liquid Flow Sensor FS400",
+    "code": "FS400",
+    "family": "Food Industry"
+  },
+  {
+    "name": "Laboratory pH Sensor LAB100",
+    "code": "LAB100",
+    "family": "Laboratory"
+  },
+  {
+    "name": "Dissolved Oxygen Sensor LAB200",
+    "code": "LAB200",
+    "family": "Laboratory"
+  },
+  {
+    "name": "Laboratory Turbidity Sensor LAB300",
+    "code": "LAB300",
+    "family": "Laboratory"
+  },
+  {
+    "name": "Electrical Conductivity Sensor LAB400",
+    "code": "LAB400",
+    "family": "Laboratory"
+  }
+]

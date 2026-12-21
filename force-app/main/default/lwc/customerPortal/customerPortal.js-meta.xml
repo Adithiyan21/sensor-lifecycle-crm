@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Customer Portal</masterLabel>
+    <description>Authenticated customer portal: dashboard, sensors, purchase history, service requests and profile.</description>
+    <targets>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="brandName" type="String" label="Brand name" default="Sensora Technologies" />
+            <property name="supportPhone" type="String" label="Support phone" default="+91 80726 08649" />
+            <property name="supportEmail" type="String" label="Support email" default="support@example.com" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

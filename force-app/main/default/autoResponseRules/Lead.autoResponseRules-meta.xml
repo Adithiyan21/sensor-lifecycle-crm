@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AutoResponseRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <autoResponseRule>
+        <fullName>Lead Auto-Response Rule</fullName>
+        <active>true</active>
+        <ruleEntry>
+            <criteriaItems>
+                <field>Lead.RecordTypeId</field>
+                <operation>equals</operation>
+                <value>Dealer</value>
+            </criteriaItems>
+            <senderEmail>sales@example.com</senderEmail>
+            <senderName>Sales Team</senderName>
+            <template>PublicFolder/Lead_Dealer_Welcome_1796106725535</template>
+        </ruleEntry>
+        <ruleEntry>
+            <criteriaItems>
+                <field>Lead.RecordTypeId</field>
+                <operation>equals</operation>
+                <value>Customer</value>
+            </criteriaItems>
+            <senderEmail>sales@example.com</senderEmail>
+            <senderName>Sales Team</senderName>
+            <template>PublicFolder/Lead_Customer_Welcome_1796106571444</template>
+        </ruleEntry>
+    </autoResponseRule>
+</AutoResponseRules>

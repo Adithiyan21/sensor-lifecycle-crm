@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>When a sensor becomes Renewed or Cancelled, cancel its open Work Orders so no technician visits an inactive sensor.</description>
+    <environments>Default</environments>
+    <interviewLabel>AST_RT_Closed_Cancel_Open_WO {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>AST_RT_Closed_Cancel_Open_WO</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Cancel_Open_Work_Orders</name>
+        <label>Cancel Open Work Orders</label>
+        <locationX>176</locationX>
+        <locationY>215</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AssetId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsClosed</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Canceled</stringValue>
+            </value>
+        </inputAssignments>
+        <object>WorkOrder</object>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Cancel_Open_Work_Orders</targetReference>
+        </connector>
+        <filterFormula>AND(ISCHANGED({!$Record.Status}), OR(ISPICKVAL({!$Record.Status}, &apos;Renewed&apos;), ISPICKVAL({!$Record.Status}, &apos;Cancelled&apos;)))</filterFormula>
+        <object>Asset</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

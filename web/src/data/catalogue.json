@@ -1,0 +1,539 @@
+{
+  "currency": "INR",
+  "priceNote": "Website prices from Salesforce (Website Price Book), excluding GST",
+  "families": [
+    {
+      "order": 1,
+      "slug": "temperature",
+      "name": "Temperature",
+      "tagline": "Cold rooms, kitchens, boilers and process lines.",
+      "leadSensorInterest": "Temperature",
+      "productCount": 4,
+      "priceFrom": 4500,
+      "validityRange": "12–18 months",
+      "flagship": "TS200"
+    },
+    {
+      "order": 2,
+      "slug": "pressure",
+      "name": "Pressure",
+      "tagline": "Pipelines, pumps, hydraulics and high-pressure equipment.",
+      "leadSensorInterest": "Pressure",
+      "productCount": 4,
+      "priceFrom": 6000,
+      "validityRange": "12–18 months",
+      "flagship": "PS300"
+    },
+    {
+      "order": 3,
+      "slug": "gas-leak",
+      "name": "Gas Leak",
+      "tagline": "LPG, methane, carbon monoxide and multi-gas safety.",
+      "leadSensorInterest": "Gas Leak",
+      "productCount": 4,
+      "priceFrom": 3500,
+      "validityRange": "12 months",
+      "flagship": "GL100"
+    },
+    {
+      "order": 4,
+      "slug": "car-parking",
+      "name": "Car Parking",
+      "tagline": "Obstacle detection and smart bay occupancy.",
+      "leadSensorInterest": "Car Parking",
+      "productCount": 4,
+      "priceFrom": 8000,
+      "validityRange": "24–36 months",
+      "flagship": "CS100"
+    },
+    {
+      "order": 5,
+      "slug": "door",
+      "name": "Door",
+      "tagline": "Open/close status for doors, gates and shutters.",
+      "leadSensorInterest": "Door",
+      "productCount": 3,
+      "priceFrom": 1500,
+      "validityRange": "24–36 months",
+      "flagship": "DS100"
+    },
+    {
+      "order": 6,
+      "slug": "motion",
+      "name": "Motion",
+      "tagline": "PIR, microwave and dual-tech movement detection.",
+      "leadSensorInterest": "Motion",
+      "productCount": 3,
+      "priceFrom": 2500,
+      "validityRange": "24–36 months",
+      "flagship": "MS100"
+    },
+    {
+      "order": 7,
+      "slug": "level",
+      "name": "Level",
+      "tagline": "Tank and liquid level for water, fuel and process tanks.",
+      "leadSensorInterest": null,
+      "productCount": 3,
+      "priceFrom": 3000,
+      "validityRange": "12–24 months",
+      "flagship": "LS100"
+    },
+    {
+      "order": 8,
+      "slug": "car-sensors",
+      "name": "Car Sensors",
+      "tagline": "Engine, wheel-speed, tyre-pressure and air-flow sensing for cars.",
+      "leadSensorInterest": null,
+      "productCount": 4,
+      "priceFrom": 4500,
+      "validityRange": "12–24 months",
+      "flagship": "AS100"
+    },
+    {
+      "order": 9,
+      "slug": "bike-sensors",
+      "name": "Bike Sensors",
+      "tagline": "Throttle, crankshaft, fuel and engine sensing for motorcycles.",
+      "leadSensorInterest": null,
+      "productCount": 4,
+      "priceFrom": 1800,
+      "validityRange": "12–24 months",
+      "flagship": "BS100"
+    },
+    {
+      "order": 10,
+      "slug": "food-industry",
+      "name": "Food Industry",
+      "tagline": "Hygienic pH, conductivity, Brix and flow sensing for food plants.",
+      "leadSensorInterest": null,
+      "productCount": 4,
+      "priceFrom": 12000,
+      "validityRange": "12–36 months",
+      "flagship": "FS100"
+    },
+    {
+      "order": 11,
+      "slug": "laboratory",
+      "name": "Laboratory",
+      "tagline": "pH, dissolved oxygen, turbidity and conductivity for labs.",
+      "leadSensorInterest": null,
+      "productCount": 4,
+      "priceFrom": 5000,
+      "validityRange": "12 months",
+      "flagship": "LAB100"
+    }
+  ],
+  "products": [
+    {
+      "code": "TS200",
+      "name": "Digital Temperature Sensor",
+      "family": "temperature",
+      "standardPrice": 4500,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Monitor process and storage temperatures.",
+      "flagship": true
+    },
+    {
+      "code": "TS300",
+      "name": "Infrared Temperature Sensor",
+      "family": "temperature",
+      "standardPrice": 7500,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Measure surface temperature without contact.",
+      "flagship": false
+    },
+    {
+      "code": "TS400",
+      "name": "Wireless Temperature Sensor",
+      "family": "temperature",
+      "standardPrice": 9500,
+      "validityMonths": 18,
+      "installationIncluded": true,
+      "description": "Transmit remote temperature readings.",
+      "flagship": false
+    },
+    {
+      "code": "TS500",
+      "name": "High Temperature Sensor",
+      "family": "temperature",
+      "standardPrice": 12500,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Monitor boilers and high-temperature processes.",
+      "flagship": false
+    },
+    {
+      "code": "PS300",
+      "name": "Digital Pressure Sensor",
+      "family": "pressure",
+      "standardPrice": 6000,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Monitor pressure in pipelines and machinery.",
+      "flagship": true
+    },
+    {
+      "code": "PS400",
+      "name": "Hydraulic Pressure Sensor",
+      "family": "pressure",
+      "standardPrice": 8500,
+      "validityMonths": 18,
+      "installationIncluded": true,
+      "description": "Measure hydraulic system pressure.",
+      "flagship": false
+    },
+    {
+      "code": "PS500",
+      "name": "Differential Pressure Sensor",
+      "family": "pressure",
+      "standardPrice": 10500,
+      "validityMonths": 18,
+      "installationIncluded": true,
+      "description": "Measure pressure difference across two points.",
+      "flagship": false
+    },
+    {
+      "code": "PS600",
+      "name": "High Pressure Sensor",
+      "family": "pressure",
+      "standardPrice": 15000,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Monitor high-pressure equipment.",
+      "flagship": false
+    },
+    {
+      "code": "GL100",
+      "name": "LPG Gas Leak Sensor",
+      "family": "gas-leak",
+      "standardPrice": 3500,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Detect LPG leakage in kitchens and facilities.",
+      "flagship": true
+    },
+    {
+      "code": "GL200",
+      "name": "Methane Gas Sensor",
+      "family": "gas-leak",
+      "standardPrice": 6500,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Detect methane in industrial environments.",
+      "flagship": false
+    },
+    {
+      "code": "GL300",
+      "name": "Carbon Monoxide Sensor",
+      "family": "gas-leak",
+      "standardPrice": 8000,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Monitor carbon monoxide concentration.",
+      "flagship": false
+    },
+    {
+      "code": "GL400",
+      "name": "Multi-Gas Detection Sensor",
+      "family": "gas-leak",
+      "standardPrice": 18000,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Monitor multiple target gases in facilities.",
+      "flagship": false
+    },
+    {
+      "code": "CS100",
+      "name": "Ultrasonic Parking Sensor",
+      "family": "car-parking",
+      "standardPrice": 8000,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Detect nearby obstacles during parking.",
+      "flagship": true
+    },
+    {
+      "code": "CS200",
+      "name": "Electromagnetic Parking Sensor",
+      "family": "car-parking",
+      "standardPrice": 9000,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Detect nearby obstacles using a bumper strip.",
+      "flagship": false
+    },
+    {
+      "code": "CS300",
+      "name": "Wireless Parking Sensor",
+      "family": "car-parking",
+      "standardPrice": 12000,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Relay parking obstacle information wirelessly.",
+      "flagship": false
+    },
+    {
+      "code": "CS400",
+      "name": "Smart Parking Detection Sensor",
+      "family": "car-parking",
+      "standardPrice": 16000,
+      "validityMonths": 36,
+      "installationIncluded": true,
+      "description": "Detect occupancy of parking spaces.",
+      "flagship": false
+    },
+    {
+      "code": "DS100",
+      "name": "Magnetic Door Sensor",
+      "family": "door",
+      "standardPrice": 1500,
+      "validityMonths": 24,
+      "installationIncluded": false,
+      "description": "Detect opening and closing of doors.",
+      "flagship": true
+    },
+    {
+      "code": "DS200",
+      "name": "Wireless Door Sensor",
+      "family": "door",
+      "standardPrice": 2500,
+      "validityMonths": 24,
+      "installationIncluded": false,
+      "description": "Send remote door-open or door-closed status.",
+      "flagship": false
+    },
+    {
+      "code": "DS300",
+      "name": "Industrial Door Sensor",
+      "family": "door",
+      "standardPrice": 4500,
+      "validityMonths": 36,
+      "installationIncluded": true,
+      "description": "Monitor industrial doors and shutters.",
+      "flagship": false
+    },
+    {
+      "code": "MS100",
+      "name": "PIR Motion Sensor",
+      "family": "motion",
+      "standardPrice": 2500,
+      "validityMonths": 24,
+      "installationIncluded": false,
+      "description": "Detect movement through infrared changes.",
+      "flagship": true
+    },
+    {
+      "code": "MS200",
+      "name": "Microwave Motion Sensor",
+      "family": "motion",
+      "standardPrice": 4500,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Detect movement using microwave signals.",
+      "flagship": false
+    },
+    {
+      "code": "MS300",
+      "name": "Dual Technology Motion Sensor",
+      "family": "motion",
+      "standardPrice": 7500,
+      "validityMonths": 36,
+      "installationIncluded": true,
+      "description": "Combine PIR and microwave detection.",
+      "flagship": false
+    },
+    {
+      "code": "LS100",
+      "name": "Float Level Sensor",
+      "family": "level",
+      "standardPrice": 3000,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Detect liquid level using a float.",
+      "flagship": true
+    },
+    {
+      "code": "LS200",
+      "name": "Ultrasonic Level Sensor",
+      "family": "level",
+      "standardPrice": 9500,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Measure tank level without liquid contact.",
+      "flagship": false
+    },
+    {
+      "code": "LS300",
+      "name": "Radar Level Sensor",
+      "family": "level",
+      "standardPrice": 22000,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Measure tank level using radar signals.",
+      "flagship": false
+    },
+    {
+      "code": "AS100",
+      "name": "Oxygen Sensor",
+      "family": "car-sensors",
+      "standardPrice": 4500,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Measure oxygen in engine exhaust gases.",
+      "flagship": true
+    },
+    {
+      "code": "AS200",
+      "name": "ABS Wheel Speed Sensor",
+      "family": "car-sensors",
+      "standardPrice": 5500,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Monitor wheel speed for ABS control.",
+      "flagship": false
+    },
+    {
+      "code": "AS300",
+      "name": "Tyre Pressure Monitoring Sensor",
+      "family": "car-sensors",
+      "standardPrice": 6500,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Monitor vehicle tyre air pressure.",
+      "flagship": false
+    },
+    {
+      "code": "AS400",
+      "name": "Mass Air Flow Sensor",
+      "family": "car-sensors",
+      "standardPrice": 8500,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Measure air entering a vehicle engine.",
+      "flagship": false
+    },
+    {
+      "code": "BS100",
+      "name": "Throttle Position Sensor",
+      "family": "bike-sensors",
+      "standardPrice": 2500,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Detect motorcycle throttle position.",
+      "flagship": true
+    },
+    {
+      "code": "BS200",
+      "name": "Crankshaft Position Sensor",
+      "family": "bike-sensors",
+      "standardPrice": 3500,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Monitor crankshaft position and speed.",
+      "flagship": false
+    },
+    {
+      "code": "BS300",
+      "name": "Fuel Level Sensor",
+      "family": "bike-sensors",
+      "standardPrice": 1800,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Measure fuel level in the motorcycle tank.",
+      "flagship": false
+    },
+    {
+      "code": "BS400",
+      "name": "Engine Temperature Sensor",
+      "family": "bike-sensors",
+      "standardPrice": 2000,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Monitor motorcycle engine temperature.",
+      "flagship": false
+    },
+    {
+      "code": "FS100",
+      "name": "Food Grade pH Sensor",
+      "family": "food-industry",
+      "standardPrice": 12000,
+      "validityMonths": 12,
+      "installationIncluded": true,
+      "description": "Measure acidity during food and beverage processing.",
+      "flagship": true
+    },
+    {
+      "code": "FS200",
+      "name": "CIP Conductivity Sensor",
+      "family": "food-industry",
+      "standardPrice": 18000,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Monitor conductivity during CIP cleaning.",
+      "flagship": false
+    },
+    {
+      "code": "FS300",
+      "name": "Inline Brix Sensor",
+      "family": "food-industry",
+      "standardPrice": 45000,
+      "validityMonths": 24,
+      "installationIncluded": true,
+      "description": "Estimate soluble solids in juice and beverages.",
+      "flagship": false
+    },
+    {
+      "code": "FS400",
+      "name": "Hygienic Liquid Flow Sensor",
+      "family": "food-industry",
+      "standardPrice": 28000,
+      "validityMonths": 36,
+      "installationIncluded": true,
+      "description": "Measure liquid flow in hygienic pipelines.",
+      "flagship": false
+    },
+    {
+      "code": "LAB100",
+      "name": "Laboratory pH Sensor",
+      "family": "laboratory",
+      "standardPrice": 5000,
+      "validityMonths": 12,
+      "installationIncluded": false,
+      "description": "Measure pH of laboratory samples.",
+      "flagship": true
+    },
+    {
+      "code": "LAB200",
+      "name": "Dissolved Oxygen Sensor",
+      "family": "laboratory",
+      "standardPrice": 12500,
+      "validityMonths": 12,
+      "installationIncluded": false,
+      "description": "Measure dissolved oxygen in liquid samples.",
+      "flagship": false
+    },
+    {
+      "code": "LAB300",
+      "name": "Laboratory Turbidity Sensor",
+      "family": "laboratory",
+      "standardPrice": 9500,
+      "validityMonths": 12,
+      "installationIncluded": false,
+      "description": "Measure cloudiness of liquid samples.",
+      "flagship": false
+    },
+    {
+      "code": "LAB400",
+      "name": "Electrical Conductivity Sensor",
+      "family": "laboratory",
+      "standardPrice": 7500,
+      "validityMonths": 12,
+      "installationIncluded": false,
+      "description": "Measure electrical conductivity of laboratory solutions.",
+      "flagship": false
+    }
+  ]
+}

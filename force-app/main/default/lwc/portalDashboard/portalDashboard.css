@@ -1,0 +1,95 @@
+@import 'c/portalStyles';
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.stat {
+    position: relative;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 0.125rem;
+    padding: 1.1rem 1.25rem;
+    border-radius: 16px;
+    border: 1px solid var(--sp-line, #e2e8f0);
+    background: #ffffff;
+    text-align: left; font: inherit; color: inherit;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    box-shadow: 0 1px 2px rgba(11, 37, 69, 0.04);
+}
+.stat::after {
+    content: ''; position: absolute; inset: auto -30% -60% auto;
+    width: 9rem; height: 9rem; border-radius: 50%;
+    background: var(--accent-soft); opacity: 0.6;
+}
+.stat:hover { transform: translateY(-2px); box-shadow: 0 12px 28px -16px rgba(11, 37, 69, 0.35); border-color: var(--accent); }
+.stat:focus-visible { outline: 3px solid rgba(56, 189, 248, 0.55); outline-offset: 2px; }
+.stat-icon {
+    width: 2.25rem; height: 2.25rem; border-radius: 10px;
+    display: grid; place-items: center; margin-bottom: 0.5rem;
+    background: var(--accent-soft);
+    --slds-c-icon-color-foreground-default: var(--accent);
+    position: relative; z-index: 1;
+}
+.stat-value { font-size: 1.875rem; font-weight: 800; line-height: 1.1; color: var(--sp-ink, #0b2545); position: relative; z-index: 1; }
+.stat-label { font-weight: 700; color: var(--sp-ink, #0b2545); position: relative; z-index: 1; }
+.stat-hint { color: var(--sp-muted, #64748b); font-size: 0.75rem; position: relative; z-index: 1; }
+.stat-blue { --accent: #1769e0; --accent-soft: #dbeafe; }
+.stat-green { --accent: #16a34a; --accent-soft: #dcfce7; }
+.stat-amber { --accent: #d97706; --accent-soft: #fef3c7; }
+.stat-sky { --accent: #0284c7; --accent-soft: #e0f2fe; }
+.stat-navy { --accent: #0b2545; --accent-soft: #e2e8f0; }
+
+.cta {
+    margin-top: 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: 1.1rem 1.25rem;
+    background: linear-gradient(110deg, #0b2545 0%, #1769e0 70%, #38bdf8 130%);
+    border: none; color: #ffffff;
+}
+.cta-title { margin: 0; font-weight: 700; font-size: 1rem; }
+.cta-text { margin: 0.125rem 0 0; color: #dbeafe; }
+.cta .btn-primary { background: #ffffff; color: #0b2545; white-space: nowrap; --slds-c-icon-color-foreground-default: #0b2545; }
+.cta .btn-primary:hover { background: #e0f2fe; }
+
+.grid { margin-top: 1rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.open-cases { margin-top: 1rem; }
+
+.list { list-style: none; margin: 0; padding: 0.25rem 0; }
+.list-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid var(--sp-line, #e2e8f0);
+}
+.list-row:last-child { border-bottom: none; }
+.list-main { min-width: 0; }
+.list-main p { margin: 0; }
+.list-side { display: flex; flex-direction: column; align-items: flex-end; gap: 0.25rem; }
+
+.timeline { list-style: none; margin: 0; padding: 0.5rem 0; }
+.tl-item {
+    width: 100%;
+    display: flex; align-items: center; gap: 0.75rem;
+    padding: 0.6rem 1.25rem;
+    border: none; background: transparent; font: inherit; color: inherit; text-align: left;
+    cursor: pointer;
+}
+.tl-item:hover { background: var(--sp-surface, #f8fbff); }
+.tl-item:focus-visible { outline: 3px solid rgba(56, 189, 248, 0.55); outline-offset: -3px; }
+.tl-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.tl-when { color: var(--sp-muted, #64748b); font-size: 0.75rem; white-space: nowrap; }
+.dot {
+    width: 1.875rem; height: 1.875rem; border-radius: 50%;
+    display: grid; place-items: center; flex-shrink: 0;
+}
+.dot-asset { background: #dcfce7; --slds-c-icon-color-foreground-default: #16a34a; }
+.dot-order { background: #dbeafe; --slds-c-icon-color-foreground-default: #1769e0; }
+.dot-case { background: #fef3c7; --slds-c-icon-color-foreground-default: #d97706; }
+
+@media (max-width: 1100px) {
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+    .grid { grid-template-columns: 1fr; }
+    .cta { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 420px) {
+    .stats { grid-template-columns: 1fr; }
+}

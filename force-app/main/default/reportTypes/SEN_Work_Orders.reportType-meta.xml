@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>WorkOrder</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>Sensora Work Orders</description>
+    <label>Sensora Work Orders</label>
+    <sections>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Subject</field>
+            <table>WorkOrder</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Status</field>
+            <table>WorkOrder</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Account.Name</field>
+            <table>WorkOrder</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>WorkType.Name</field>
+            <table>WorkOrder</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Asset.Name</field>
+            <table>WorkOrder</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>ServiceTerritory.Name</field>
+            <table>WorkOrder</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>LastModifiedDate</field>
+            <table>WorkOrder</table>
+        </columns>
+        <masterLabel>Sensora Work Orders</masterLabel>
+    </sections>
+</ReportType>

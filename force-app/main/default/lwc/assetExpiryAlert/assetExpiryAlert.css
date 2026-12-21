@@ -1,0 +1,292 @@
+```css
+:host {
+    display: block;
+}
+
+/* Main Card */
+.expiry-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e5eaf0;
+    box-shadow: 0 5px 20px rgba(20, 45, 70, 0.10);
+}
+
+/* Header */
+.card-header {
+    background: linear-gradient(120deg, #142d46, #285477);
+    padding: 22px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.icon-box {
+    background: rgba(255, 255, 255, 0.14);
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-box lightning-icon {
+    --slds-c-icon-color-foreground-default: #ffffff;
+}
+
+.card-header h2 {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.card-header p {
+    color: #c3d5e5;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-top: 5px;
+}
+
+/* Status Badge */
+.status {
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status.active {
+    background: #d9f8e8;
+    color: #087443;
+}
+
+.status.warning {
+    background: #fff0cf;
+    color: #9a5900;
+}
+
+.status.expired {
+    background: #ffe0e0;
+    color: #b42318;
+}
+
+.status.unavailable {
+    background: #e9edf2;
+    color: #536579;
+}
+
+/* Countdown Section */
+.countdown-section {
+    background: #f7f9fc;
+    padding: 22px 25px;
+}
+
+.countdown-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #536579;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.live-indicator {
+    color: #15966a;
+    font-size: 10px;
+}
+
+/* Three Countdown Boxes */
+.countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.time-box {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 13px;
+    padding: 18px 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 7px rgba(20, 45, 70, 0.04);
+    min-width: 0;
+}
+
+.time-box strong {
+    color: #183c5c;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box span {
+    color: #8291a2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 7px;
+}
+
+.combined-time strong {
+    font-size: 27px;
+    white-space: nowrap;
+}
+
+/* Expiry Date */
+.expiry-date {
+    margin-top: 16px;
+    padding: 13px 16px;
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #536579;
+}
+
+.expiry-date lightning-icon {
+    --slds-c-icon-color-foreground-default: #285477;
+}
+
+.expiry-date span {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.expiry-date strong {
+    color: #183c5c;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Alert Message */
+.message {
+    margin: 18px 25px 22px;
+    padding: 15px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    border-radius: 11px;
+}
+
+.message p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+.message strong {
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* Warning - Red */
+.warning-message {
+    background: #fff1f1;
+    border: 1px solid #f3caca;
+    color: #c62828;
+}
+
+.warning-message lightning-icon {
+    --slds-c-icon-color-foreground-default: #dc2626;
+}
+
+.warning-message strong {
+    color: #c62828;
+}
+
+.warning-message p {
+    color: #b42318;
+}
+
+/* Expired - Red */
+.expired-message {
+    background: #ffeaea;
+    border: 1px solid #f2cccc;
+    color: #a32121;
+}
+
+.expired-message lightning-icon {
+    --slds-c-icon-color-foreground-default: #c62828;
+}
+
+/* Active - Green */
+.active-message {
+    background: #eaf8f0;
+    border: 1px solid #c6e9d3;
+    color: #176b42;
+}
+
+.active-message lightning-icon {
+    --slds-c-icon-color-foreground-default: #16834e;
+}
+
+/* Unavailable */
+.unavailable-message {
+    background: #f1f4f8;
+    border: 1px solid #dce3eb;
+    color: #536579;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .card-header {
+        padding: 16px;
+    }
+
+    .card-header h2 {
+        font-size: 17px;
+    }
+
+    .countdown-section {
+        padding: 17px 12px;
+    }
+
+    .countdown-grid {
+        gap: 6px;
+    }
+
+    .time-box {
+        padding: 14px 2px;
+    }
+
+    .time-box strong {
+        font-size: 23px;
+    }
+
+    .combined-time strong {
+        font-size: 19px;
+    }
+
+    .time-box span {
+        font-size: 8px;
+    }
+
+    .expiry-date {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .message {
+        margin: 14px;
+    }
+}

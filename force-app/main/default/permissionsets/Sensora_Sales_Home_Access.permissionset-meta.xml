@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>SensoraSalesHomeController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Allows internal sales users to use the Sensora customer purchase workspace on Home.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Sensora Sales Home Access</label>
+</PermissionSet>

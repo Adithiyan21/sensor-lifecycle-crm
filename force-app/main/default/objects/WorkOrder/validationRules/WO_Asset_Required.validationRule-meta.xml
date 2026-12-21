@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WO_Asset_Required</fullName>
+    <active>true</active>
+    <description>Installation and repair work orders must be linked to a sensor.</description>
+    <errorConditionFormula>AND(ISNEW(), ISBLANK(AssetId), OR(WorkTypeId = &apos;08qC40000003Ju9IAE&apos;, WorkTypeId = &apos;08qC40000003JvlIAE&apos;))</errorConditionFormula>
+    <errorDisplayField>AssetId</errorDisplayField>
+    <errorMessage>Select the sensor (Asset) for this installation or repair work order.</errorMessage>
+</ValidationRule>

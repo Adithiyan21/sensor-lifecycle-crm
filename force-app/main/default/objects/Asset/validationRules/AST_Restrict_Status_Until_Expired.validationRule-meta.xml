@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AST_Restrict_Status_Until_Expired</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  OR(
+    ISNEW(),
+    ISCHANGED(Status)
+  ),
+  OR(
+    AND(
+      ISPICKVAL(Status, &quot;Renewed&quot;),
+      OR(
+        ISBLANK(UsageEndDate),
+        UsageEndDate &gt; TODAY() + 3
+      )
+    ),
+    AND(
+      ISPICKVAL(Status, &quot;Cancelled&quot;),
+      OR(
+        ISBLANK(UsageEndDate),
+        UsageEndDate &gt; TODAY()
+      )
+    )
+  )
+)</errorConditionFormula>
+    <errorMessage>A sensor can be set to Renewed only from 3 days before its Expiry Date, and to Cancelled only on or after its Expiry Date.</errorMessage>
+</ValidationRule>

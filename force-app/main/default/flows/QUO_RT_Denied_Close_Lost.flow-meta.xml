@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <customErrors>
+        <name>Show_Error</name>
+        <label>Show Error</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <customErrorMessages>
+            <errorMessage>The opportunity could not be closed as lost. Details: {!$Flow.FaultMessage}</errorMessage>
+            <isFieldError>false</isFieldError>
+        </customErrorMessages>
+    </customErrors>
+    <description>When the synced Quote becomes Denied, sets the Opportunity to Closed Lost with a Loss Reason mapped from the quote&apos;s rejection reason, and keeps the customer&apos;s words in the Opportunity Description.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>fxDescription</name>
+        <dataType>String</dataType>
+        <expression>LEFT(&apos;Quote &apos; &amp; {!$Record.QuoteNumber} &amp; &apos; rejected by customer on &apos; &amp; TEXT(TODAY()) &amp; &apos;. Reason: &apos; &amp; BLANKVALUE({!$Record.Cancel_Reason__c}, &apos;not given&apos;), 32000)</expression>
+    </formulas>
+    <formulas>
+        <name>fxLossReason</name>
+        <dataType>String</dataType>
+        <expression>IF(OR(CONTAINS({!fxReason}, &apos;price&apos;), CONTAINS({!fxReason}, &apos;cost&apos;), CONTAINS({!fxReason}, &apos;expensive&apos;)), &apos;Price Too High&apos;, IF(CONTAINS({!fxReason}, &apos;competitor&apos;), &apos;Chose Competitor&apos;, IF(CONTAINS({!fxReason}, &apos;budget&apos;), &apos;No Budget&apos;, &apos;Project Cancelled&apos;)))</expression>
+    </formulas>
+    <formulas>
+        <name>fxReason</name>
+        <dataType>String</dataType>
+        <expression>LOWER(BLANKVALUE({!$Record.Cancel_Reason__c}, &apos;&apos;))</expression>
+    </formulas>
+    <interviewLabel>QUO_RT_Denied_Close_Lost {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>QUO_RT_Denied_Close_Lost</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Close_Lost_Opportunity</name>
+        <label>Close Lost Opportunity</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <faultConnector>
+            <targetReference>Show_Error</targetReference>
+        </faultConnector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.OpportunityId</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>SyncedQuoteId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsClosed</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Description</field>
+            <value>
+                <elementReference>fxDescription</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Loss_Reason__c</field>
+            <value>
+                <elementReference>fxLossReason</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>StageName</field>
+            <value>
+                <stringValue>Closed Lost</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Opportunity</object>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Close_Lost_Opportunity</targetReference>
+        </connector>
+        <filterFormula>AND(ISPICKVAL({!$Record.Status}, &apos;Denied&apos;), ISCHANGED({!$Record.Status}))</filterFormula>
+        <object>Quote</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

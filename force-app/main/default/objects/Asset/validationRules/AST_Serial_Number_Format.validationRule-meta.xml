@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AST_Serial_Number_Format</fullName>
+    <active>true</active>
+    <description>A new or changed serial number must be the sensor&apos;s product code, a hyphen and 4 digits, for example AS200-1234.</description>
+    <errorConditionFormula>AND(
+  ISCHANGED(SerialNumber),
+  NOT(ISBLANK(SerialNumber)),
+  OR(
+    NOT(REGEX(SerialNumber, &quot;[A-Z]{2,4}[0-9]{3}-[0-9]{4}&quot;)),
+    AND(NOT(ISBLANK(Product2.ProductCode)), NOT(BEGINS(SerialNumber, Product2.ProductCode &amp; &quot;-&quot;)))
+  )
+)</errorConditionFormula>
+    <errorDisplayField>SerialNumber</errorDisplayField>
+    <errorMessage>Enter the serial number as the product code, a hyphen and 4 digits, for example AS200-1234. It must start with this sensor&apos;s product code.</errorMessage>
+</ValidationRule>

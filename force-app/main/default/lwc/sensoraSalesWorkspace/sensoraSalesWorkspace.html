@@ -1,0 +1,242 @@
+<template>
+    <div class="home-banner">
+        <video class="banner-video" autoplay muted loop playsinline preload="auto" aria-label="Sensora Technologies animated banner">
+            <source src={bannerUrl} type="video/mp4" />
+            Your browser does not support the animated Sensora banner.
+        </video>
+        <div class="banner-copy">
+            <p class="banner-powered">Powered by Salesforce</p>
+            <h1>Sensora Technologies</h1>
+            <p class="banner-tagline">Intelligent Sensing Solutions</p>
+            <p class="banner-business">Manufacturing <span>•</span> Monitoring <span>•</span> Connecting Business</p>
+            <p class="banner-families">Vehicle Sensors <span>•</span> Industrial Sensors <span>•</span> IoT Solutions <span>•</span> Business CRM</p>
+        </div>
+        <div class="banner-details">
+            <p>Sensora supplies sensor solutions directly to customers and corporates, and through dealers.</p>
+            <p class="banner-branches"><span>Chennai Branch · Tamil Nadu</span><span>Kochi Branch · Kerala</span></p>
+        </div>
+    </div>
+    <section class="workspace" aria-label="Sensora sales workspace">
+        <article class="product-panel">
+            <div class="product-background-orbit orbit-large"></div>
+            <div class="product-background-orbit orbit-small"></div>
+            <header class="product-header">
+                <p class="eyebrow"><span class="live-dot"></span> PRODUCT SPOTLIGHT</p>
+                <div class="carousel-count">{carouselPosition} <span>/</span> {carouselTotal}</div>
+            </header>
+
+            <div class="product-showcase" aria-live="polite">
+                <div class="product-art-stage">
+                    <div class="product-glow"></div>
+                    <div class="orbit-ring ring-one"></div>
+                    <div class="orbit-ring ring-two"></div>
+                    <img class="sensor-image" src={activeProduct.imageUrl} alt={activeProduct.imageAlt} />
+                    <span class="spec-pill"><span class="live-dot"></span> {activeProduct.family}</span>
+                </div>
+                <div class="product-copy">
+                    <span class="family-chip">{activeProduct.family}</span>
+                    <h2>{activeProduct.name}</h2>
+                    <p class="product-code">PRODUCT CODE <strong>{activeProduct.productCode}</strong></p>
+                    <button class="product-link" type="button" onclick={openProduct} disabled={isLoadingProducts}>
+                        View product <span aria-hidden="true">↗</span>
+                    </button>
+                </div>
+            </div>
+
+            <footer class="carousel-controls">
+                <div class="carousel-dots" aria-label="Choose featured product">
+                    <template for:each={carouselDots} for:item="dot">
+                        <button key={dot.productCode} class={dot.cssClass} type="button" data-index={dot.index} onclick={selectProduct} aria-label={dot.label} aria-pressed={dot.isActive}></button>
+                    </template>
+                </div>
+                <div class="carousel-buttons">
+                    <button class="carousel-arrow" type="button" onclick={previousProduct} aria-label="Previous product">‹</button>
+                    <button class="carousel-arrow" type="button" onclick={nextProduct} aria-label="Next product">›</button>
+                </div>
+            </footer>
+            <div class="panel-footer"><span class="footer-mark">S</span> SENSORA TECHNOLOGIES <span class="footer-separator">/</span> SENSOR FAMILIES ROTATE AUTOMATICALLY</div>
+        </article>
+
+        <article class="account-panel">
+            <header class="account-heading">
+                <div>
+                    <p class="eyebrow blue-eyebrow">CUSTOMER DESK</p>
+                    <h2>Account finder</h2>
+                    <p class="account-intro">Search by account name or a contact email. Select an account to view its profile, contacts, orders and sensors.</p>
+                </div>
+                <span class="search-icon" aria-hidden="true">⌕</span>
+            </header>
+
+            <div class="search-area">
+                <label class="search-label" for="account-search">Account name or contact email</label>
+                <div class="search-input-wrap">
+                    <span class="search-prefix" aria-hidden="true">⌕</span>
+                    <input
+                        id="account-search"
+                        class="search-input"
+                        type="search"
+                        value={searchTerm}
+                        placeholder="Type an account name or email…"
+                        oninput={handleSearchInput}
+                        onfocus={handleSearchFocus}
+                        onkeydown={handleSearchKeydown}
+                        autocomplete="off"
+                        aria-label="Search customer accounts by name or contact email"
+                        aria-expanded={showSuggestions}
+                        aria-controls="account-suggestions"
+                        role="combobox" />
+                    <template if:true={searchTerm}>
+                        <button class="clear-search" type="button" onclick={clearAccount} aria-label="Clear account search">×</button>
+                    </template>
+                </div>
+                <template if:true={isSearching}>
+                    <div class="search-status" role="status"><span class="mini-loader"></span> Searching accounts…</div>
+                </template>
+                <template if:true={showSuggestions}>
+                    <ul id="account-suggestions" class="suggestions" role="listbox" aria-label="Matching customer accounts">
+                        <template for:each={suggestions} for:item="account">
+                            <li key={account.accountId} role="presentation">
+                                <button class="suggestion" type="button" data-id={account.accountId} onclick={selectAccount} role="option">
+                                    <span class="account-avatar" aria-hidden="true">{account.initials}</span>
+                                    <span class="suggestion-copy">
+                                        <span class="suggestion-name">{account.accountName}</span>
+                                        <span class="suggestion-meta">
+                                            {account.recordTypeName}
+                                            <template if:true={account.contactEmail}> · {account.contactName} · {account.contactEmail}</template>
+                                            <template if:false={account.contactEmail}><template if:true={account.industry}> · {account.industry}</template></template>
+                                        </span>
+                                    </span>
+                                    <span class="suggestion-arrow" aria-hidden="true">›</span>
+                                </button>
+                            </li>
+                        </template>
+                    </ul>
+                </template>
+                <template if:true={showNoMatches}>
+                    <div class="empty-search">No customer account matched. Try the account name or a contact email.</div>
+                </template>
+                <template if:true={searchError}>
+                    <div class="error-message" role="alert">{searchError}</div>
+                </template>
+            </div>
+
+            <template if:true={isLoadingSummary}>
+                <div class="summary-loading" role="status"><span class="mini-loader"></span> Loading account details…</div>
+            </template>
+
+            <template if:true={accountSummary}>
+                <div class="account-summary">
+                    <header class="selected-account">
+                        <span class="selected-check" aria-hidden="true">✓</span>
+                        <div class="selected-copy">
+                            <p class="selected-name">{accountSummary.name}</p>
+                            <p class="selected-meta">{accountSummary.recordTypeName}<template if:true={accountSummary.type}> · {accountSummary.type}</template><template if:true={accountSummary.ownerName}> · Owner: {accountSummary.ownerName}</template></p>
+                        </div>
+                        <button class="open-account" type="button" onclick={openAccount}>Open account <span aria-hidden="true">↗</span></button>
+                    </header>
+
+                    <div class="account-stats">
+                        <div class="account-stat"><span class="stat-number">{contactCount}</span><span class="stat-label">CONTACTS</span></div>
+                        <div class="stat-divider"></div>
+                        <div class="account-stat"><span class="stat-number">{orderCount}</span><span class="stat-label">ACTIVATED ORDERS</span></div>
+                        <div class="stat-divider"></div>
+                        <div class="account-stat"><span class="stat-number">{sensorCount}</span><span class="stat-label">SENSORS</span></div>
+                    </div>
+
+                    <section class="details-section" aria-label="Account profile details">
+                        <div class="section-heading"><span class="section-label">ACCOUNT PROFILE</span><span class="section-rule"></span></div>
+                        <div class="account-details-grid">
+                            <template if:true={accountSummary.phone}><div class="detail-cell"><span>Phone</span><strong>{accountSummary.phone}</strong></div></template>
+                            <template if:true={accountSummary.website}><div class="detail-cell"><span>Website</span><lightning-formatted-url value={accountSummary.website} target="_blank"></lightning-formatted-url></div></template>
+                            <template if:true={accountSummary.industry}><div class="detail-cell"><span>Industry</span><strong>{accountSummary.industry}</strong></div></template>
+                            <template if:true={accountSummary.territory}><div class="detail-cell"><span>Proposed territory</span><strong>{accountSummary.territory}</strong></div></template>
+                            <template if:true={accountSummary.accountStatus}><div class="detail-cell"><span>Account status</span><strong>{accountSummary.accountStatus}</strong></div></template>
+                            <template if:true={accountSummary.gstNumber}><div class="detail-cell"><span>GST number</span><strong>{accountSummary.gstNumber}</strong></div></template>
+                            <template if:true={accountSummary.annualRevenue}><div class="detail-cell"><span>Annual revenue</span><strong>{formattedRevenue}</strong></div></template>
+                            <template if:true={accountSummary.numberOfEmployees}><div class="detail-cell"><span>Employees</span><strong>{accountSummary.numberOfEmployees}</strong></div></template>
+                            <template if:true={accountSummary.closedReason}><div class="detail-cell"><span>Closure reason</span><strong>{accountSummary.closedReason}</strong></div></template>
+                            <template if:true={accountSummary.closedDate}><div class="detail-cell"><span>Closed date</span><lightning-formatted-date-time value={accountSummary.closedDate} year="numeric" month="short" day="2-digit" time-zone="UTC"></lightning-formatted-date-time></div></template>
+                            <template if:true={billingAddress}><div class="detail-cell address-cell"><span>Billing address</span><strong>{billingAddress}</strong></div></template>
+                        </div>
+                        <template if:true={accountSummary.description}><p class="account-description">{accountSummary.description}</p></template>
+                    </section>
+
+                    <template if:true={hasContacts}>
+                        <section class="details-section" aria-label="Account contacts">
+                            <div class="section-heading"><span class="section-label">ACCOUNT CONTACTS</span><span class="section-rule"></span></div>
+                            <div class="contact-list">
+                                <template for:each={accountSummary.contacts} for:item="contact">
+                                    <div class="contact-row" key={contact.contactId}>
+                                        <span class="contact-avatar" aria-hidden="true">{contact.initials}</span>
+                                        <div class="contact-copy"><strong>{contact.name}</strong><span>{contact.title}<template if:true={contact.department}> · {contact.department}</template></span></div>
+                                        <div class="contact-methods"><template if:true={contact.email}><span>{contact.email}</span></template><template if:true={contact.bestPhone}><span>{contact.bestPhone}</span></template></div>
+                                    </div>
+                                </template>
+                            </div>
+                        </section>
+                    </template>
+
+                    <section class="details-section" aria-label="Account purchase history">
+                        <div class="section-heading"><span class="section-label">CONFIRMED PURCHASES</span><span class="section-rule"></span></div>
+                        <template if:true={hasPurchases}>
+                            <div class="purchase-list">
+                                <template for:each={accountSummary.confirmedOrders} for:item="order">
+                                    <div class="purchase-row" key={order.orderId}>
+                                        <div class="purchase-icon" aria-hidden="true">✓</div>
+                                        <div class="purchase-copy"><span class="purchase-title">Order {order.orderNumber}</span><span class="purchase-meta">Activated <template if:true={order.purchaseDate}> · <lightning-formatted-date-time value={order.purchaseDate} year="numeric" month="short" day="2-digit" time-zone="UTC"></lightning-formatted-date-time></template></span></div>
+                                        <span class="purchase-amount">{order.formattedAmount}</span>
+                                        <button class="celebrate-button" type="button" data-order-id={order.orderId} onclick={celebratePurchase} aria-label="Celebrate this confirmed order">✦</button>
+                                    </div>
+                                </template>
+                            </div>
+                        </template>
+                        <template if:false={hasPurchases}><div class="empty-inline">No activated orders are recorded for this account.</div></template>
+                    </section>
+
+                    <template if:true={hasSensors}>
+                        <section class="details-section" aria-label="Registered sensors">
+                            <div class="section-heading"><span class="section-label">REGISTERED SENSORS</span><span class="section-rule"></span></div>
+                            <div class="sensor-list">
+                                <template for:each={accountSummary.sensors} for:item="sensor">
+                                    <div class="sensor-row" key={sensor.assetId}>
+                                        <span class="sensor-indicator" aria-hidden="true"></span><span class="sensor-name">{sensor.productName}</span><span class="sensor-code">{sensor.productCode}</span><span class="sensor-status">{sensor.status}</span>
+                                    </div>
+                                </template>
+                            </div>
+                        </section>
+                    </template>
+                </div>
+            </template>
+            <template if:true={summaryError}><div class="error-message summary-error" role="alert">{summaryError}</div></template>
+            <template if:false={accountSummary}>
+                <div class="account-placeholder">
+                    <div class="placeholder-orbit"><span class="placeholder-search">⌕</span><span class="placeholder-spark spark-one">✦</span><span class="placeholder-spark spark-two">✧</span></div>
+                    <p>Select an account to view its full profile.</p>
+                    <span>Account and purchase data follows your Salesforce record access.</span>
+                </div>
+            </template>
+            <div class="account-bottom"><span>ACCOUNT WORKSPACE</span><span>LIVE SALESFORCE DATA <span class="live-dot"></span></span></div>
+        </article>
+    </section>
+
+    <template if:true={showCelebration}>
+        <section class="celebration" role="dialog" aria-modal="true" aria-labelledby="celebration-title">
+            <div class="celebration-glow"></div>
+            <div class="confetti" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="celebration-content">
+                <div class="celebration-seal"><span>✦</span></div>
+                <p class="celebration-eyebrow">A SENSORA MOMENT</p>
+                <h2 id="celebration-title">Purchase confirmed!</h2>
+                <p class="celebration-customer">Congratulations, {accountSummary.name}</p>
+                <p class="celebration-order">Order {celebrationOrder.orderNumber} <span>·</span> {celebrationOrder.formattedAmount}</p>
+                <p class="celebration-note">Another customer choosing smarter sensing. Here’s to what comes next.</p>
+                <lightning-button variant="brand" label="Back to home" onclick={closeCelebration}></lightning-button>
+            </div>
+            <button class="celebration-close" type="button" onclick={closeCelebration} aria-label="Close celebration">×</button>
+        </section>
+    </template>
+</template>

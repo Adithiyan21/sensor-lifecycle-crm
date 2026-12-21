@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ORD_Cancel_Only_By_Automation</fullName>
+    <active>true</active>
+    <description>Orders are cancelled only by the automation after all 3 payment links are used (it sets Cancellation Reason = Payment Not Received in the same save, and that field is read-only on the layout). Users can&apos;t pick Cancelled by hand.</description>
+    <errorConditionFormula>AND(
+  ISPICKVAL(Status, &apos;Cancelled&apos;),
+  OR(ISNEW(), ISCHANGED(Status)),
+  NOT(ISPICKVAL(CnclReason, &apos;Payment Not Received&apos;))
+)</errorConditionFormula>
+    <errorDisplayField>Status</errorDisplayField>
+    <errorMessage>Orders cannot be cancelled manually. An order is cancelled automatically when all 3 payment links have been used without payment.</errorMessage>
+</ValidationRule>

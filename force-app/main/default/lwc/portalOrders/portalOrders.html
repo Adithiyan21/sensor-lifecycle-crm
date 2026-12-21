@@ -1,0 +1,80 @@
+<template>
+    <template lwc:if={hasOrders}>
+        <div class="summary">
+            <div class="summary-item"><span class="summary-value">{summary.orders}</span><span class="muted">Orders</span></div>
+            <div class="summary-item"><span class="summary-value">{summary.products}</span><span class="muted">Units purchased</span></div>
+        </div>
+
+        <div class="orders">
+            <template for:each={orders} for:item="o">
+                <article key={o.id} class="card order">
+                    <div class="order-head">
+                        <div class="order-id">
+                            <span class="order-icon" aria-hidden="true"><lightning-icon icon-name="utility:cart" size="x-small" alternative-text=""></lightning-icon></span>
+                            <div>
+                                <h2 class="card-title">{o.title}</h2>
+                                <p class="card-sub">Placed {o.date} · {o.itemsLabel}</p>
+                            </div>
+                        </div>
+                        <div class="order-meta">
+                            <span class={o.pill}>{o.statusLabel}</span>
+                            <template lwc:if={o.hasPayment}>
+                                <span class={o.paymentPill}>Payment: {o.paymentStatus}</span>
+                            </template>
+                            <span class="order-total">{o.total}</span>
+                            <button type="button" class="btn btn-link" data-id={o.id} aria-expanded={o.ariaExpanded} aria-controls={o.panelId} onclick={handleToggle}>
+                                <lightning-icon icon-name={o.chevron} size="xx-small" alternative-text=""></lightning-icon>
+                                <span class="sr-only">Toggle products for {o.title}</span>
+                            </button>
+                        </div>
+                    </div>
+                    <template lwc:if={o.open}>
+                        <div id={o.panelId}>
+                            <template lwc:if={o.hasLines}>
+                                <div class="table-wrap">
+                                    <table class="data">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">Product</th>
+                                                <th scope="col">Quantity</th>
+                                                <th scope="col">Unit price</th>
+                                                <th scope="col">Line total</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <template for:each={o.lines} for:item="l">
+                                                <tr key={l.key}>
+                                                    <td data-label="Product">
+                                                        <span>
+                                                            <span class="cell-strong">{l.product}</span>
+                                                            <span class="cell-sub mono">{l.code}</span>
+                                                        </span>
+                                                    </td>
+                                                    <td data-label="Quantity">{l.quantity}</td>
+                                                    <td data-label="Unit price">{l.unit}</td>
+                                                    <td data-label="Line total" class="cell-strong">{l.total}</td>
+                                                </tr>
+                                            </template>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </template>
+                            <template lwc:else>
+                                <p class="no-lines muted">No product lines recorded for this order.</p>
+                            </template>
+                        </div>
+                    </template>
+                </article>
+            </template>
+        </div>
+    </template>
+    <template lwc:else>
+        <section class="card">
+            <div class="empty">
+                <span class="empty-icon"><lightning-icon icon-name="utility:cart" size="small" alternative-text=""></lightning-icon></span>
+                <p class="empty-title">No orders yet</p>
+                <p>Your purchases from Sensora will be listed here.</p>
+            </div>
+        </section>
+    </template>
+</template>

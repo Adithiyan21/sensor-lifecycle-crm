@@ -1,0 +1,95 @@
+<template>
+    <section class="card">
+        <div class="card-head toolbar">
+            <div>
+                <h2 class="card-title">Registered sensors</h2>
+                <p class="card-sub">{countLabel}</p>
+            </div>
+            <div class="tools">
+                <div class="chips" role="group" aria-label="Filter by status">
+                    <template for:each={filters} for:item="f">
+                        <button key={f.id} type="button" class={f.cls} data-id={f.id} aria-pressed={f.pressed} onclick={handleFilter}>{f.label}</button>
+                    </template>
+                </div>
+                <lightning-input type="search" label="Search sensors" variant="label-hidden" placeholder="Search product or serial number" value={query} onchange={handleSearch} class="search"></lightning-input>
+            </div>
+        </div>
+
+        <template lwc:if={hasRows}>
+            <div class="table-wrap">
+                <table class="data">
+                    <thead>
+                        <tr>
+                            <th scope="col">Product</th>
+                            <th scope="col">Serial number</th>
+                            <th scope="col">Installed</th>
+                            <th scope="col">Expiry</th>
+                            <th scope="col">Status</th>
+                            <th scope="col"><span class="sr-only">Actions</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template for:each={rows} for:item="a">
+                            <tr key={a.id}>
+                                <td data-label="Product">
+                                    <span class="product">
+                                        <span class="product-icon" aria-hidden="true"><lightning-icon icon-name="utility:pulse" size="x-small" alternative-text=""></lightning-icon></span>
+                                        <span>
+                                            <span class="cell-strong">{a.title}</span>
+                                            <span class="cell-sub">{a.productFamily}</span>
+                                        </span>
+                                    </span>
+                                </td>
+                                <td data-label="Serial number"><span class="mono">{a.serial}</span></td>
+                                <td data-label="Installed">{a.installed}</td>
+                                <td data-label="Expiry">
+                                    <span>
+                                        <span>{a.expires}</span>
+                                        <span class={a.leftCls}>{a.left}</span>
+                                    </span>
+                                </td>
+                                <td data-label="Status"><span class={a.pill}>{a.statusLabel}</span></td>
+                                <td class="td-actions">
+                                    <span class="actions">
+                                        <button type="button" class="btn btn-link" data-id={a.id} aria-expanded={a.ariaExpanded} aria-controls={a.detailId} onclick={handleToggle}>{a.toggleLabel}</button>
+                                        <template lwc:if={a.canRequest}>
+                                            <button type="button" class="btn btn-ghost" data-id={a.id} onclick={handleRequest}>Request service</button>
+                                        </template>
+                                    </span>
+                                </td>
+                            </tr>
+                            <template lwc:if={a.expanded}>
+                                <tr key={a.detailId} class="detail-row">
+                                    <td colspan="6" id={a.detailId}>
+                                        <dl class="details">
+                                            <div><dt>Product code</dt><dd class="mono">{a.productCode}</dd></div>
+                                            <div><dt>Product family</dt><dd>{a.productFamily}</dd></div>
+                                            <div><dt>Purchase date</dt><dd>{a.purchased}</dd></div>
+                                            <div><dt>Warranty</dt><dd>{a.warrantyStatus}</dd></div>
+                                            <div class="wide"><dt>Product details</dt><dd>{a.productDescription}</dd></div>
+                                            <div class="wide"><dt>Notes</dt><dd>{a.description}</dd></div>
+                                        </dl>
+                                    </td>
+                                </tr>
+                            </template>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+        </template>
+        <template lwc:elseif={hasAssets}>
+            <div class="empty">
+                <span class="empty-icon"><lightning-icon icon-name="utility:search" size="small" alternative-text=""></lightning-icon></span>
+                <p class="empty-title">No sensors match</p>
+                <p>Try a different search or filter.</p>
+            </div>
+        </template>
+        <template lwc:else>
+            <div class="empty">
+                <span class="empty-icon"><lightning-icon icon-name="utility:pulse" size="small" alternative-text=""></lightning-icon></span>
+                <p class="empty-title">No sensors registered yet</p>
+                <p>Sensors appear here once they are registered to your account by our team.</p>
+            </div>
+        </template>
+    </section>
+</template>

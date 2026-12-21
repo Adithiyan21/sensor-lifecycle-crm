@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PAY_Final_Status_Locked</fullName>
+    <active>true</active>
+    <description>A Paid payment can never change status. An Expired or Cancelled payment can only change to Paid (a late Razorpay payment confirmation). Keeps attempt counts and order activation correct.</description>
+    <errorConditionFormula>AND(
+  ISCHANGED(Payment_Status__c),
+  OR(
+    ISPICKVAL(PRIORVALUE(Payment_Status__c), &apos;Paid&apos;),
+    AND(
+      OR(
+        ISPICKVAL(PRIORVALUE(Payment_Status__c), &apos;Expired&apos;),
+        ISPICKVAL(PRIORVALUE(Payment_Status__c), &apos;Cancelled&apos;)
+      ),
+      NOT(ISPICKVAL(Payment_Status__c, &apos;Paid&apos;))
+    )
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Payment_Status__c</errorDisplayField>
+    <errorMessage>The payment status cannot be changed. Paid, Expired and Cancelled are final statuses and are updated automatically from Razorpay.</errorMessage>
+</ValidationRule>

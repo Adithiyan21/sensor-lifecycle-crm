@@ -1,0 +1,72 @@
+<template>
+    <section class="expiry-card">
+
+        <!-- Header -->
+        <div class="card-header">
+            <div class="header-left">
+                <div class="icon-box">
+                    <lightning-icon
+                        icon-name="utility:shield"
+                        size="medium"
+                        alternative-text="Warranty">
+                    </lightning-icon>
+                </div>
+
+                <div>
+                    <h2>Asset Warranty</h2>
+                    <p>LIFECYCLE MONITORING</p>
+                </div>
+            </div>
+
+            <span class={statusClass}>{status}</span>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown-section">
+
+            <div class="countdown-heading">
+                <span>TIME UNTIL EXPIRY</span>
+                <span class="live-indicator">● LIVE</span>
+            </div>
+
+            <div class="countdown-grid">
+
+                <div class="time-box">
+                    <strong>{days}</strong>
+                    <span>DAYS</span>
+                </div>
+
+                <div class="time-box">
+                    <strong>{hours}</strong>
+                    <span>HOURS</span>
+                </div>
+
+                <div class="time-box combined-time">
+                    <strong>{minutes} : {seconds}</strong>
+                    <span>MINUTES : SECONDS</span>
+                </div>
+
+            </div>
+
+            
+
+        </div>
+
+        <!-- Warning Message -->
+        <div class={messageClass}>
+
+            <lightning-icon
+                icon-name="utility:warning"
+                size="small"
+                alternative-text="Alert">
+            </lightning-icon>
+
+            <div>
+                <strong>{alertTitle}</strong>
+                <p>{message}</p>
+            </div>
+
+        </div>
+
+    </section>
+</template>

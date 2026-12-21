@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Request to save a copy of a sent email. Published when the running user (for example the website guest user) cannot save EmailMessage records itself.</description>
+    <eventType>HighVolume</eventType>
+    <label>Email Copy</label>
+    <pluralLabel>Email Copies</pluralLabel>
+    <publishBehavior>PublishAfterCommit</publishBehavior>
+</CustomObject>
